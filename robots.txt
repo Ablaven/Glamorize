@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ablaven.github.io/Glamorize/sitemap.xml
