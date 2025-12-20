@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Use the Glamorize size guide to find your perfect fit across categories and brands.">
+
+    <link rel="canonical" href="sizeguide.html">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Glamorize | Size Guide">
+    <meta property="og:description" content="Use the Glamorize size guide to find your perfect fit across categories and brands.">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:url" content="sizeguide.html">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Glamorize | Size Guide">
+    <meta name="twitter:description" content="Use the Glamorize size guide to find your perfect fit across categories and brands.">
+    <meta name="twitter:image" content="logo.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+<title>Glamorize | Size Guide</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="js/tailwind-config.js"></script>
+
+    <link rel="stylesheet" href="css/sizeguide.css">
+    <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="antialiased">
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+
+
+
+            <div class="sparkle-glow" id="sparkleGlow"></div>
+
+    <header id="main-header" class="fixed top-0 w-full z-50 bg-glam-light/90 backdrop-blur-sm border-b border-glam-pale transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="flex items-center">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-14 mr-2">
+                        <span class="text-2xl font-light tracking-widest uppercase hover:text-glam-deep transition-colors">Glamorize</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Our Story</a>
+                    <a href="glamyai.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Glamy AI</a>
+                    <a href="categories.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Categories</a>
+                    <a href="localbrands.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Local Brands</a>
+                    <a href="community.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Community</a>
+                    <a href="contact.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-6">
+                    <button onclick="toggleSearch()" class="text-gray-800 hover:text-glam-deep transition hidden sm:block" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                    </button>
+
+                    <div class="relative hidden sm:block">
+  <button id="profile-menu-button" type="button" class="text-gray-800 hover:text-glam-deep transition" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" onclick="toggleProfileMenu()" aria-label="Account">
+    <i class="fa-regular fa-user text-lg"></i>
+  </button>
+  <div id="profile-menu" class="profile-menu hidden" role="menu" aria-labelledby="profile-menu-button"></div>
+</div>
+
+                    <a href="#" class="text-gray-800 hover:text-glam-deep transition" id="sparkleIcon" aria-label="Sparkle">
+                        <img src="Glam.png" alt="Sparkle" class="h-10 w-10">
+                    </a>
+
+                    <button id="mobile-menu-button" class="md:hidden text-gray-800" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="search-bar" class="hidden absolute top-full left-0 w-full bg-white border-b border-glam-pale py-4 px-6 shadow-sm">
+            <div class="max-w-3xl mx-auto flex items-center border-b border-gray-300 pb-2">
+                <input type="text" placeholder="Search for collections, brands, or vibes..." class="w-full outline-none text-lg text-gray-600 bg-transparent placeholder-gray-300 font-light">
+                <button class="text-glam-deep uppercase text-xs font-bold tracking-wider">Search</button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-b border-gray-200">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
+                <a href="index.html" class="block py-2 text-gray-800 hover:text-glam-deep">Our Story</a>
+                <a href="glamyai.html" class="block py-2 text-gray-800 hover:text-glam-deep">Glamy AI</a>
+                <a href="categories.html" class="block py-2 text-gray-800 hover:text-glam-deep">Categories</a>
+                <a href="localbrands.html" class="block py-2 text-gray-800 hover:text-glam-deep">Local Brands</a>
+                <a href="community.html" class="block py-2 text-gray-800 hover:text-glam-deep">Community</a>
+                <a href="contact.html" class="block py-2 text-gray-800 hover:text-glam-deep">Contact</a>
+                <div class="pt-4 w-full flex flex-col items-center gap-2">
+                    <div id="mobile-auth-links">
+                      <a href="login.html" class="w-full max-w-xs text-center py-2 border border-glam-pale rounded-lg text-gray-800 hover:text-glam-deep hover:border-glam-deep transition">Log In</a>
+                      <a href="signup.html" class="w-full max-w-xs text-center py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="pt-24 pb-16">
+        <!-- Page Title -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-5xl font-light mb-4 gradient-text">Size Guide</h1>
+                <p class="text-gray-500 text-sm uppercase tracking-wide">Find your perfect fit</p>
+            </div>
+        </div>
+
+        <!-- Interactive Size Finder -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <div class="bg-white rounded-xl p-8 shadow-sm mb-8">
+                <h2 class="text-2xl font-light text-gray-900 mb-6 text-center">Find Your Size</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-lg font-medium mb-4 text-center">Gender</h3>
+                        <div class="space-y-2">
+                            <div class="body-type p-3 rounded-lg border border-gray-200 text-center" onclick="selectGender('women')">
+                                <i class="fas fa-venus mr-2"></i> Women
+                            </div>
+                            <div class="body-type p-3 rounded-lg border border-gray-200 text-center" onclick="selectGender('men')">
+                                <i class="fas fa-mars mr-2"></i> Men
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-medium mb-4 text-center">Height</h3>
+                        <div class="flex items-center">
+                            <input type="range" id="heightRange" min="150" max="200" value="170" class="flex-1" oninput="updateHeight(this.value)">
+                            <span id="heightValue" class="ml-4 text-glam-deep font-medium">170 cm</span>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-medium mb-4 text-center">Fit Preference</h3>
+                        <div class="space-y-2">
+                            <div class="body-type p-3 rounded-lg border border-gray-200 text-center" onclick="selectFit('regular')">
+                                Regular Fit
+                            </div>
+                            <div class="body-type p-3 rounded-lg border border-gray-200 text-center" onclick="selectFit('slim')">
+                                Slim Fit
+                            </div>
+                            <div class="body-type p-3 rounded-lg border border-gray-200 text-center" onclick="selectFit('oversized')">
+                                Oversized Fit
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-6">
+                    <button onclick="calculateSize()" class="px-8 py-3 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">
+                        <i class="fas fa-magic mr-2"></i> Find My Size
+                    </button>
+                </div>
+                
+                <div id="sizeResult" class="hidden mt-6 p-4 bg-glam-light rounded-lg text-center">
+                    <p class="text-lg font-medium text-glam-deep mb-2">Your Recommended Size</p>
+                    <p id="recommendedSize" class="text-3xl font-bold text-gray-900">M</p>
+                    <p class="text-gray-600 text-sm mt-2">Based on your selections, we recommend size M for the perfect fit</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Size Charts -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <h2 class="text-3xl font-light text-gray-900 mb-8 text-center">Size Charts</h2>
+            
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                <!-- Tab Navigation -->
+                <div class="flex border-b border-gray-200">
+                    <button onclick="showTab('tops')" class="tab-button active flex-1 px-4 py-3 text-center font-medium" id="tops-tab">
+                        Tops
+                    </button>
+                    <button onclick="showTab('bottoms')" class="tab-button flex-1 px-4 py-3 text-center font-medium" id="bottoms-tab">
+                        Bottoms
+                    </button>
+                    <button onclick="showTab('shoes')" class="tab-button flex-1 px-4 py-3 text-center font-medium" id="shoes-tab">
+                        Shoes
+                    </button>
+                    <button onclick="showTab('accessories')" class="tab-button flex-1 px-4 py-3 text-center font-medium" id="accessories-tab">
+                        Accessories
+                    </button>
+                </div>
+                
+                <!-- Tab Content -->
+                <div class="p-8">
+                    <!-- Tops Tab -->
+                    <div id="tops-content" class="tab-content">
+                        <div class="overflow-x-auto">
+                            <table class="w-full min-w-[600px]">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-3 px-4 font-medium text-gray-700">Size</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Chest (cm)</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Waist (cm)</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Hips (cm)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">XS</td>
+                                        <td class="py-3 px-4 text-center">78-82</td>
+                                        <td class="py-3 px-4 text-center">60-64</td>
+                                        <td class="py-3 px-4 text-center">84-88</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">S</td>
+                                        <td class="py-3 px-4 text-center">82-86</td>
+                                        <td class="py-3 px-4 text-center">64-68</td>
+                                        <td class="py-3 px-4 text-center">88-92</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">M</td>
+                                        <td class="py-3 px-4 text-center">86-90</td>
+                                        <td class="py-3 px-4 text-center">68-72</td>
+                                        <td class="py-3 px-4 text-center">92-96</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">L</td>
+                                        <td class="py-3 px-4 text-center">90-94</td>
+                                        <td class="py-3 px-4 text-center">72-76</td>
+                                        <td class="py-3 px-4 text-center">96-100</td>
+                                    </tr>
+                                    <tr class="hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">XL</td>
+                                        <td class="py-3 px-4 text-center">94-98</td>
+                                        <td class="py-3 px-4 text-center">76-80</td>
+                                        <td class="py-3 px-4 text-center">100-104</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Bottoms Tab (Hidden by default) -->
+                    <div id="bottoms-content" class="tab-content hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full min-w-[600px]">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-3 px-4 font-medium text-gray-700">Size</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Waist (cm)</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Hips (cm)</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Inseam (cm)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">XS</td>
+                                        <td class="py-3 px-4 text-center">60-64</td>
+                                        <td class="py-3 px-4 text-center">84-88</td>
+                                        <td class="py-3 px-4 text-center">76-78</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">S</td>
+                                        <td class="py-3 px-4 text-center">64-68</td>
+                                        <td class="py-3 px-4 text-center">88-92</td>
+                                        <td class="py-3 px-4 text-center">78-80</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">M</td>
+                                        <td class="py-3 px-4 text-center">68-72</td>
+                                        <td class="py-3 px-4 text-center">92-96</td>
+                                        <td class="py-3 px-4 text-center">80-82</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">L</td>
+                                        <td class="py-3 px-4 text-center">72-76</td>
+                                        <td class="py-3 px-4 text-center">96-100</td>
+                                        <td class="py-3 px-4 text-center">82-84</td>
+                                    </tr>
+                                    <tr class="hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">XL</td>
+                                        <td class="py-3 px-4 text-center">76-80</td>
+                                        <td class="py-3 px-4 text-center">100-104</td>
+                                        <td class="py-3 px-4 text-center">84-86</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Shoes Tab (Hidden by default) -->
+                    <div id="shoes-content" class="tab-content hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full min-w-[600px]">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-3 px-4 font-medium text-gray-700">Size</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">EU</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">US</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">UK</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Foot Length (cm)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">36</td>
+                                        <td class="py-3 px-4 text-center">36</td>
+                                        <td class="py-3 px-4 text-center">5.5</td>
+                                        <td class="py-3 px-4 text-center">3.5</td>
+                                        <td class="py-3 px-4 text-center">23-23.5</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">37</td>
+                                        <td class="py-3 px-4 text-center">37</td>
+                                        <td class="py-3 px-4 text-center">6</td>
+                                        <td class="py-3 px-4 text-center">5.5</td>
+                                        <td class="py-3 px-4 text-center">23.5-24</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">38</td>
+                                        <td class="py-3 px-4 text-center">38</td>
+                                        <td class="py-3 px-4 text-center">6.5</td>
+                                        <td class="py-3 px-4 text-center">6</td>
+                                        <td class="py-3 px-4 text-center">24-24.5</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">39</td>
+                                        <td class="py-3 px-4 text-center">39</td>
+                                        <td class="py-3 px-4 text-center">7</td>
+                                        <td class="py-3 px-4 text-center">6.5</td>
+                                        <td class="py-3 px-4 text-center">24.5-25</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">40</td>
+                                        <td class="py-3 px-4 text-center">40</td>
+                                        <td class="py-3 px-4 text-center">7.5</td>
+                                        <td class="py-3 px-4 text-center">7</td>
+                                        <td class="py-3 px-4 text-center">25-25.5</td>
+                                    </tr>
+                                    <tr class="hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">41</td>
+                                        <td class="py-3 px-4 text-center">41</td>
+                                        <td class="py-3 px-4 text-center">8</td>
+                                        <td class="py-3 px-4 text-center">7.5</td>
+                                        <td class="py-3 px-4 text-center">25.5-26</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Accessories Tab (Hidden by default) -->
+                    <div id="accessories-content" class="tab-content hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full min-w-[600px]">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-3 px-4 font-medium text-gray-700">Size</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">One Size</th>
+                                        <th class="text-center py-3 px-4 font-medium text-gray-700">Adjustable</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">OS</td>
+                                        <td class="py-3 px-4 text-center">Fits Most</td>
+                                        <td class="py-3 px-4 text-center">No</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">S</td>
+                                        <td class="py-3 px-4 text-center">Small</td>
+                                        <td class="py-3 px-4 text-center">No</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">M</td>
+                                        <td class="py-3 px-4 text-center">Medium</td>
+                                        <td class="py-3 px-4 text-center">No</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">L</td>
+                                        <td class="py-3 px-4 text-center">Large</td>
+                                        <td class="py-3 px-4 text-center">No</td>
+                                    </tr>
+                                    <tr class="hover:bg-glam-light/30">
+                                        <td class="py-3 px-4 font-medium">XL</td>
+                                        <td class="py-3 px-4 text-center">Extra Large</td>
+                                        <td class="py-3 px-4 text-center">No</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How to Measure -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <h2 class="text-3xl font-light text-gray-900 mb-8 text-center">How to Measure</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-medium mb-6 text-center text-glam-deep">Women's Measurements</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="measurement-item flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                                <i class="fas fa-ruler-vertical text-glam-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-2">Bust</h4>
+                                <p class="text-gray-600 text-sm">Measure around the fullest part of your bust, keeping the tape measure parallel to the floor.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="measurement-item flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                                <i class="fas fa-ruler-horizontal text-glam-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-2">Waist</h4>
+                                <p class="text-gray-600 text-sm">Measure around your natural waistline, keeping the tape measure comfortably loose.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="measurement-item flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                                <i class="fas fa-ruler-combined text-glam-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-2">Hips</h4>
+                                <p class="text-gray-600 text-sm">Measure around the fullest part of your hips, keeping your feet together.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-glam-light rounded-lg">
+                        <p class="text-center text-gray-700 font-medium">Pro Tip</p>
+                        <p class="text-center text-gray-600 text-sm mt-2">Ask a friend to help measure for the most accurate results!</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-medium mb-6 text-center text-glam-deep">Men's Measurements</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="measurement-item flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                                <i class="fas fa-ruler-vertical text-glam-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-2">Chest</h4>
+                                <p class="text-gray-600 text-sm">Measure around the fullest part of your chest, keeping the tape measure parallel to the floor.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="measurement-item flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                                <i class="fas fa-ruler-horizontal text-glam-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-2">Waist</h4>
+                                <p class="text-gray-600 text-sm">Measure around your natural waistline, keeping the tape measure comfortably loose.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="measurement-item flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                                <i class="fas fa-ruler-combined text-glam-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-2">Hips</h4>
+                                <p class="text-gray-600 text-sm">Measure around the fullest part of your hips, keeping your feet together.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-glam-light rounded-lg">
+                        <p class="text-center text-gray-700 font-medium">Pro Tip</p>
+                        <p class="text-center text-gray-600 text-sm mt-2">Measure yourself at the end of the day when your body is most relaxed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- International Size Conversion -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <h2 class="text-3xl font-light text-gray-900 mb-8 text-center">International Size Conversion</h2>
+            
+            <div class="bg-white rounded-xl p-6 shadow-sm">
+                <div class="overflow-x-auto">
+                    <table class="w-full min-w-[700px]">
+                        <thead>
+                            <tr class="border-b border-gray-200">
+                                <th class="text-left py-3 px-4 font-medium text-gray-700">Size</th>
+                                <th class="text-center py-3 px-4 font-medium text-gray-700">US</th>
+                                <th class="text-center py-3 px-4 font-medium text-gray-700">UK</th>
+                                <th class="text-center py-3 px-4 font-medium text-gray-700">EU</th>
+                                <th class="text-center py-3 px-4 font-medium text-gray-700">Japan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                <td class="py-3 px-4 font-medium">XS</td>
+                                <td class="py-3 px-4 text-center">0-2</td>
+                                <td class="py-3 px-4 text-center">4-6</td>
+                                <td class="py-3 px-4 text-center">32-34</td>
+                                <td class="py-3 px-4 text-center">S</td>
+                            </tr>
+                            <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                <td class="py-3 px-4 font-medium">S</td>
+                                <td class="py-3 px-4 text-center">2-4</td>
+                                <td class="py-3 px-4 text-center">6-8</td>
+                                <td class="py-3 px-4 text-center">34-36</td>
+                                <td class="py-3 px-4 text-center">M</td>
+                            </tr>
+                            <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                <td class="py-3 px-4 font-medium">M</td>
+                                <td class="py-3 px-4 text-center">4-6</td>
+                                <td class="py-3 px-4 text-center">8-10</td>
+                                <td class="py-3 px-4 text-center">36-38</td>
+                                <td class="py-3 px-4 text-center">L</td>
+                            </tr>
+                            <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                <td class="py-3 px-4 font-medium">L</td>
+                                <td class="py-3 px-4 text-center">6-8</td>
+                                <td class="py-3 px-4 text-center">10-12</td>
+                                <td class="py-3 px-4 text-center">38-40</td>
+                                <td class="py-3 px-4 text-center">LL</td>
+                            </tr>
+                            <tr class="border-b border-gray-100 hover:bg-glam-light/30">
+                                <td class="py-3 px-4 font-medium">XL</td>
+                                <td class="py-3 px-4 text-center">8-10</td>
+                                <td class="py-3 px-4 text-center">12-14</td>
+                                <td class="py-3 px-4 text-center">40-42</td>
+                                <td class="py-3 px-4 text-center">LLL</td>
+                            </tr>
+                            <tr class="hover:bg-glam-light/30">
+                                <td class="py-3 px-4 font-medium">XXL</td>
+                                <td class="py-3 px-4 text-center">10-12</td>
+                                <td class="py-3 px-4 text-center">14-16</td>
+                                <td class="py-3 px-4 text-center">42-44</td>
+                                <td class="py-3 px-4 text-center">4L</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fit Tips -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <h2 class="text-3xl font-light text-gray-900 mb-8 text-center">Fit Tips</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="tip-card bg-white rounded-xl p-6 shadow-sm">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-glam-light flex items-center justify-center">
+                        <i class="fas fa-tshirt text-glam-deep text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium mb-3 text-center">Regular Fit</h3>
+                    <p class="text-gray-600 text-sm">Standard fit with room to move comfortably. Our most popular fit option.</p>
+                </div>
+                
+                <div class="tip-card bg-white rounded-xl p-6 shadow-sm">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-glam-light flex items-center justify-center">
+                        <i class="fas fa-user-tie text-glam-deep text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium mb-3 text-center">Slim Fit</h3>
+                    <p class="text-gray-600 text-sm">Tailored but not tight. Sleek silhouette with a modern look.</p>
+                </div>
+                
+                <div class="tip-card bg-white rounded-xl p-6 shadow-sm">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-glam-light flex items-center justify-center">
+                        <i class="fas fa-expand-arrows-alt text-glam-deep text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium mb-3 text-center">Oversized Fit</h3>
+                    <p class="text-gray-600 text-sm">Relaxed fit with extra room. Trendy and comfortable for all-day wear.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-glam-deep to-glam-soft rounded-xl p-8 text-white">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl font-light mb-4">Still Unsure About Your Size?</h2>
+                    <p class="mb-8 opacity-90">Our glam experts are here to help you find the perfect fit</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="mailto:size@glamorize.com" class="px-6 py-3 bg-white text-glam-deep rounded-lg font-medium hover:bg-glam-light transition">
+                            <i class="fas fa-envelope mr-2"></i> Email Our Experts
+                        </a>
+                        <a href="tel:+201234567890" class="px-6 py-3 bg-white/20 backdrop-blur-sm text-white rounded-lg font-medium hover:bg-white/30 transition">
+                            <i class="fas fa-phone mr-2"></i> Call Size Support
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-glam-light border-t border-glam-pale py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">The Glamorize Story</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Journey</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Meet The Team</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Commitment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Explore</h3>
+                    <ul class="space-y-2">
+                        <li><a href="glamyai.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamy AI</a></li>
+                        <li><a href="categories.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Shop by Category</a></li>
+                        <li><a href="localbrands.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Local Brands</a></li>
+                        <li><a href="community.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamorize Community</a></li>
+                         <li><a href="workwithus.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Work with Glamorize</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Get In Touch</a></li>
+                        <li><a href="faq.html" class="text-gray-600 hover:text-glam-deep text-sm transition">FAQ</a></li>
+                        <li><a href="helpcentre.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="terms.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Terms & Conditions</a></li>
+                        <li><a href="privacy.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Privacy Policy</a></li>
+                        <li><a href="cookie.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-10 mr-2">
+                        <span class="text-xl font-light uppercase tracking-widest">Glamorize</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">Your style, your glam. Curating the best of Egyptian fashion.</p>
+                    <h3 class="text-gray-900 font-medium mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-pinterest text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-300 mt-8 pt-8 text-center">
+                <p class="text-gray-500 text-xs">© 2025 Glamorize. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/shared.js"></script>
+    <script src="js/sizeguide.js"></script>
+</body>
+</html>

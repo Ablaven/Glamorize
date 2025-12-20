@@ -1,0 +1,41 @@
+
+        /* --- General Styles (Copied from Homepage) --- */
+        body {
+            background-color: var(--glam-bg);
+            color: #1a1a1a;
+        }
+        
+        /* Tailwind pulse animation definition */
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+        .animate-pulse {
+            animation: pulse 1s cubic-bezier(0.4, 0, 0.6, 1);
+        }
+        
+        /* Underline animation for links */
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        .hover-underline-animation::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #B169C9;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .hover-underline-animation:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+
+/* Sparkle and Filter styles are omitted as they are not needed on this page */
+
+    

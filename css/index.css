@@ -1,0 +1,100 @@
+
+        /* Custom Utilities */
+        body {
+            background-color: var(--glam-bg);
+            color: #1a1a1a;
+        }
+        
+        /* Tailwind pulse animation definition */
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+        .animate-pulse {
+            animation: pulse 1s cubic-bezier(0.4, 0, 0.6, 1);
+        }
+        
+        /* Hide scrollbar for brand carousel but keep functionality */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* --- Continuous Scrolling Brand Carousel CSS (Infinite Loop) --- */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); } 
+        }
+
+        .animate-scroll {
+            animation: scroll 30s linear infinite; 
+            display: inline-flex; 
+            white-space: nowrap;
+        }
+
+        /* Underline animation for links */
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        .hover-underline-animation::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #B169C9;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .hover-underline-animation:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+        
+        /* Sparkle hover effect (Simplified) */
+        .sparkle-glow.active { opacity: 1; }
+
+        .sparkle-particle {
+            position: fixed;
+            pointer-events: none;
+            opacity: 0;
+            z-index: 998;
+            width: 20px;
+            height: 20px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23B169C9"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>');
+            background-size: contain;
+            background-repeat: no-repeat;
+            animation: sparkleAnim 2s ease-out forwards;
+        }
+        
+        @keyframes sparkleAnim {
+            0% { opacity: 0; transform: scale(0) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1) rotate(180deg); }
+            100% { opacity: 0; transform: scale(0) rotate(360deg); }
+        }
+
+/* Filter dropdown styles */
+        .filter-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: var(--glam-surface);
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 16px;
+            z-index: 10;
+            display: none;
+        }
+        
+        .filter-dropdown.active {
+            display: block;
+        }
+
+    

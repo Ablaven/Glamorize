@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Glamorize — your style, your glam. Explore curated categories, local Egyptian brands, and community looks.">
+
+    <link rel="canonical" href="index.html">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Glamorize | Your Style, Your Glam">
+    <meta property="og:description" content="Discover Glamorize — your style, your glam. Explore curated categories, local Egyptian brands, and community looks.">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:url" content="index.html">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Glamorize | Your Style, Your Glam">
+    <meta name="twitter:description" content="Discover Glamorize — your style, your glam. Explore curated categories, local Egyptian brands, and community looks.">
+    <meta name="twitter:image" content="logo.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+<title>Glamorize | Your Style, Your Glam</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="js/tailwind-config.js"></script>
+
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="antialiased">
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+
+
+
+            <header id="main-header" class="fixed top-0 w-full z-50 bg-glam-light/90 backdrop-blur-sm border-b border-glam-pale transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="flex items-center">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-14 mr-2">
+                        <span class="text-2xl font-light tracking-widest uppercase hover:text-glam-deep transition-colors">Glamorize</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Our Story</a>
+                    <a href="glamyai.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Glamy AI</a>
+                    <a href="categories.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Categories</a>
+                    <a href="localbrands.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Local Brands</a>
+                    <a href="community.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Community</a>
+                    <a href="contact.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-6">
+                    <button onclick="toggleSearch()" class="text-gray-800 hover:text-glam-deep transition hidden sm:block" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                    </button>
+
+                    <div class="relative hidden sm:block">
+  <button id="profile-menu-button" type="button" class="text-gray-800 hover:text-glam-deep transition" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" onclick="toggleProfileMenu()" aria-label="Account">
+    <i class="fa-regular fa-user text-lg"></i>
+  </button>
+  <div id="profile-menu" class="profile-menu hidden" role="menu" aria-labelledby="profile-menu-button"></div>
+</div>
+
+                    <a href="#" class="text-gray-800 hover:text-glam-deep transition" id="sparkleIcon" aria-label="Sparkle">
+                        <img src="Glam.png" alt="Sparkle" class="h-10 w-10">
+                    </a>
+
+                    <button id="mobile-menu-button" class="md:hidden text-gray-800" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="search-bar" class="hidden absolute top-full left-0 w-full bg-white border-b border-glam-pale py-4 px-6 shadow-sm">
+            <div class="max-w-3xl mx-auto flex items-center border-b border-gray-300 pb-2">
+                <input type="text" placeholder="Search for collections, brands, or vibes..." class="w-full outline-none text-lg text-gray-600 bg-transparent placeholder-gray-300 font-light">
+                <button class="text-glam-deep uppercase text-xs font-bold tracking-wider">Search</button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-b border-gray-200">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
+                <a href="index.html" class="block py-2 text-gray-800 hover:text-glam-deep">Our Story</a>
+                <a href="glamyai.html" class="block py-2 text-gray-800 hover:text-glam-deep">Glamy AI</a>
+                <a href="categories.html" class="block py-2 text-gray-800 hover:text-glam-deep">Categories</a>
+                <a href="localbrands.html" class="block py-2 text-gray-800 hover:text-glam-deep">Local Brands</a>
+                <a href="community.html" class="block py-2 text-gray-800 hover:text-glam-deep">Community</a>
+                <a href="contact.html" class="block py-2 text-gray-800 hover:text-glam-deep">Contact</a>
+                <div class="pt-4 w-full flex flex-col items-center gap-2" id="mobile-auth-links">
+                    <a href="login.html" class="w-full max-w-xs text-center py-2 border border-glam-pale rounded-lg text-gray-800 hover:text-glam-deep hover:border-glam-deep transition">Log In</a>
+                    <a href="signup.html" class="w-full max-w-xs text-center py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="main-content" class="relative h-screen w-full overflow-hidden mt-20 md:mt-0">
+        <div id="hero-carousel" class="h-full w-full relative">
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100">
+                <img src="https://images.unsplash.com/photo-1549439602-43ebca2327af?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Hero 1">
+                <div class="absolute inset-0 bg-black/10"></div> <div class="absolute bottom-20 left-10 md:left-20 text-white">
+                    <h2 class="text-4xl md:text-6xl font-light mb-2">Ethereal Elegance</h2>
+                    <a href="categories.html" class="text-sm uppercase tracking-widest border-b border-white pb-1 hover:text-glam-pale hover:border-glam-pale transition">Discover Collection</a>
+                </div>
+            </div>
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0">
+                <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Hero 2">
+                <div class="absolute inset-0 bg-black/10"></div>
+                <div class="absolute bottom-20 left-10 md:left-20 text-white">
+                    <h2 class="text-4xl md:text-6xl font-light mb-2">Local Vibes</h2>
+                    <a href="localbrands.html" class="text-sm uppercase tracking-widest border-b border-white pb-1 hover:text-glam-pale hover:border-glam-pale transition">Shop Local</a>
+                </div>
+            </div>
+        </div>
+
+        <button onclick="changeSlide(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 text-white hover:text-glam-pale transition opacity-70 hover:opacity-100">
+            <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <button onclick="changeSlide(1)" class="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-glam-pale transition opacity-70 hover:opacity-100">
+            <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg>
+        </button>
+    </section>
+
+    <section class="bg-glam-blush/30 py-20 px-4">
+        <div class="max-w-2xl mx-auto text-center">
+            <h4 class="text-glam-deep uppercase tracking-widest text-sm font-semibold mb-4">Who We Are</h4>
+            <h2 class="text-3xl md:text-4xl font-light text-gray-800 mb-6 font-serif italic">"Your Style, Your Glam"</h2>
+            <p class="text-gray-600 leading-relaxed font-light text-lg">
+                Glamorize is more than a store; it's a curated universe where local artistry meets global trends. We believe in celebrating the unique, the bold, and the beautiful. Join us in redefining the modern aesthetic.
+            </p>
+        </div>
+    </section>
+
+    <section class="w-full py-10">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="relative w-full aspect-video bg-gray-100 rounded-xl overflow-hidden shadow-sm">
+                <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=2070&auto=format&fit=crop">
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-neon-light-398-large.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <div class="w-16 h-16 border border-white/50 rounded-full flex items-center justify-center backdrop-blur-sm">
+                        <i class="fa-solid fa-play text-white ml-1 text-xl opacity-80"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <p class="text-sm text-gray-400">Behind the scenes at Glamorize</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 border-t border-gray-100">
+        <div class="text-center mb-10">
+            <h3 class="text-2xl font-light text-gray-900">Featured Local Brands</h3>
+            <p class="text-gray-500 text-sm mt-1">Discover the best of Egyptian fashion</p>
+        </div>
+        
+        <div class="relative overflow-hidden w-full group">
+            <div class="flex items-center space-x-12 animate-scroll py-4 px-2">
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/10.jpg" alt="Brand A" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/9.jpg" alt="Brand B" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/8.jpg" alt="Brand C" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/7.jpg" alt="Brand D" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/6.jpg" alt="Brand E" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/5.jpg" alt="Brand A Copy" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/4.jpg" alt="Brand B Copy" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/3.jpg" alt="Brand C Copy" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/2.jpg" alt="Brand D Copy" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+                <a href="#" class="flex-shrink-0 opacity-80 hover:opacity-100 transition grayscale hover:grayscale-0">
+                    <img src="Images/local brands/1.jpg" alt="Brand E Copy" class="h-16 w-32 object-cover rounded-lg shadow-sm">
+                </a>
+            </div>
+            <div class="absolute top-0 left-0 h-full w-12 bg-gradient-to-r from-[#FAFAFA] to-transparent pointer-events-none"></div>
+            <div class="absolute top-0 right-0 h-full w-12 bg-gradient-to-l from-[#FAFAFA] to-transparent pointer-events-none"></div>
+        </div>
+    </section>
+
+    <section class="w-full">
+        <div class="w-full h-[60vh] relative">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=2073&auto=format&fit=crop" class="w-full h-full object-cover object-center" alt="Fashionistas">
+            <div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+                <div class="text-center bg-white/10 backdrop-blur-md p-8 rounded-sm border border-white/20">
+                    <h2 class="text-white text-3xl font-light uppercase tracking-widest">Drop your Look</h2>
+                    <p class="text-white/80 mt-2 mb-6">Rate.Post.Repeat</p>
+                    <a href="community.html" class="mt-6 bg-white text-black px-8 py-3 text-xs uppercase tracking-widest hover:bg-glam-deep hover:text-white transition duration-300">Join the Community</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-glam-light border-t border-glam-pale py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">The Glamorize Story</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Journey</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Meet The Team</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Commitment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Explore</h3>
+                    <ul class="space-y-2">
+                        <li><a href="glamyai.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamy AI</a></li>
+                        <li><a href="categories.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Shop by Category</a></li>
+                        <li><a href="localbrands.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Local Brands</a></li>
+                        <li><a href="community.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamorize Community</a></li>
+                         <li><a href="workwithus.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Work with Glamorize</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Get In Touch</a></li>
+                        <li><a href="faq.html" class="text-gray-600 hover:text-glam-deep text-sm transition">FAQ</a></li>
+                        <li><a href="helpcentre.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="terms.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Terms & Conditions</a></li>
+                        <li><a href="privacy.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Privacy Policy</a></li>
+                        <li><a href="cookie.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-10 mr-2">
+                        <span class="text-xl font-light uppercase tracking-widest">Glamorize</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">Your style, your glam. Curating the best of Egyptian fashion.</p>
+                    <h3 class="text-gray-900 font-medium mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-pinterest text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-300 mt-8 pt-8 text-center">
+                <p class="text-gray-500 text-xs">Â© 2025 Glamorize. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="hanger-cart" aria-label="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count">0</span>
+    </button>
+    
+    <button id="backToTop" onclick="scrollToTop()"
+        class="fixed bottom-24 right-6 z-40 bg-glam-deep text-white p-3 rounded-full shadow-lg transition-all duration-500 ease-in-out translate-y-20 opacity-0 hover:bg-glam-soft hover:shadow-xl">
+        <i class="fa-solid fa-arrow-up text-lg"></i>
+    </button>
+
+    <script src="js/shared.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

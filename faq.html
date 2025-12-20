@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frequently asked questions about Glamorize — orders, shipping, returns, sizing, and more.">
+
+    <link rel="canonical" href="faq.html">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FAQ | Glamorize">
+    <meta property="og:description" content="Frequently asked questions about Glamorize — orders, shipping, returns, sizing, and more.">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:url" content="faq.html">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FAQ | Glamorize">
+    <meta name="twitter:description" content="Frequently asked questions about Glamorize — orders, shipping, returns, sizing, and more.">
+    <meta name="twitter:image" content="logo.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+<title>FAQ | Glamorize</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="js/tailwind-config.js"></script>
+
+    <link rel="stylesheet" href="css/faq.css">
+    <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="antialiased">
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+
+
+
+            <header id="main-header" class="fixed top-0 w-full z-50 bg-glam-light/90 backdrop-blur-sm border-b border-glam-pale transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="flex items-center">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-14 mr-2">
+                        <span class="text-2xl font-light tracking-widest uppercase hover:text-glam-deep transition-colors">Glamorize</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Our Story</a>
+                    <a href="glamyai.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Glamy AI</a>
+                    <a href="categories.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Categories</a>
+                    <a href="localbrands.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Local Brands</a>
+                    <a href="community.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Community</a>
+                    <a href="contact.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-6">
+                    <button onclick="toggleSearch()" class="text-gray-800 hover:text-glam-deep transition hidden sm:block" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                    </button>
+
+                    <div class="relative hidden sm:block">
+  <button id="profile-menu-button" type="button" class="text-gray-800 hover:text-glam-deep transition" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" onclick="toggleProfileMenu()" aria-label="Account">
+    <i class="fa-regular fa-user text-lg"></i>
+  </button>
+  <div id="profile-menu" class="profile-menu hidden" role="menu" aria-labelledby="profile-menu-button"></div>
+</div>
+
+                    <a href="#" class="text-gray-800 hover:text-glam-deep transition" id="sparkleIcon" aria-label="Sparkle">
+                        <img src="Glam.png" alt="Sparkle" class="h-10 w-10">
+                    </a>
+
+                    <button id="mobile-menu-button" class="md:hidden text-gray-800" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="search-bar" class="hidden absolute top-full left-0 w-full bg-white border-b border-glam-pale py-4 px-6 shadow-sm">
+            <div class="max-w-3xl mx-auto flex items-center border-b border-gray-300 pb-2">
+                <input type="text" placeholder="Search for collections, brands, or vibes..." class="w-full outline-none text-lg text-gray-600 bg-transparent placeholder-gray-300 font-light">
+                <button class="text-glam-deep uppercase text-xs font-bold tracking-wider">Search</button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-b border-gray-200">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
+                <a href="index.html" class="block py-2 text-gray-800 hover:text-glam-deep">Our Story</a>
+                <a href="glamyai.html" class="block py-2 text-gray-800 hover:text-glam-deep">Glamy AI</a>
+                <a href="categories.html" class="block py-2 text-gray-800 hover:text-glam-deep">Categories</a>
+                <a href="localbrands.html" class="block py-2 text-gray-800 hover:text-glam-deep">Local Brands</a>
+                <a href="community.html" class="block py-2 text-gray-800 hover:text-glam-deep">Community</a>
+                <a href="contact.html" class="block py-2 text-gray-800 hover:text-glam-deep">Contact</a>
+                <div class="pt-4 w-full flex flex-col items-center gap-2" id="mobile-auth-links">
+                    <a href="login.html" class="w-full max-w-xs text-center py-2 border border-glam-pale rounded-lg text-gray-800 hover:text-glam-deep hover:border-glam-deep transition">Log In</a>
+                    <a href="signup.html" class="w-full max-w-xs text-center py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="main-content" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 min-h-screen bg-glam-bg">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-5xl font-light text-gray-900 mb-2">
+                    <i class="fas fa-list-ul text-glam-deep mr-2"></i> Frequently Asked Questions
+                </h1>
+                <p class="text-lg text-gray-500">
+                    Find quick answers to the most common questions about ordering, shipping, returns, and our unique features.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <h2 class="text-2xl font-medium text-glam-deep mt-8 mb-4 border-b border-glam-pale pb-2 flex items-center">
+                    <i class="fas fa-rocket mr-2"></i> About Glamorize & Glammy
+                </h2>
+
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>What is Glamorize and what is its unique value?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            [cite_start]Glamorize is a mobile fashion application that transforms overwhelming fashion shopping into a personalized, meaningful, and eco-friendly experience[cite: 541]. [cite_start]Our core promise is **"Personalized Fashion with Heart: AI Style Rooted in Heritage, Family & Sustainability."**[cite: 596]. [cite_start]We aim to redefine fashion e-commerce in Egypt by focusing on cultural relevance, family shopping coordination, and sustainability[cite: 356].
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>Who is Glammy, the AI Assistant?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            [cite_start]Glammy is our **AI Personal Stylist** [cite: 543] built directly into the app. [cite_start]Glammy's job is to make personalized style recommendations by analyzing your preferences, body shape, and existing wardrobe through its Closet Scan feature[cite: 543]. [cite_start]It integrates visual search to help you find exactly what you're looking for[cite: 543], making shopping efficient and tailored to you.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>What are Glamorize's unique features?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            We go beyond simple shopping with features designed for the Egyptian market:
+                            <ul class="list-disc ml-6 mt-2 space-y-1">
+                                [cite_start]<li>**AR Try-On:** Visualize outfits in real-time, including coordinating looks for your whole family[cite: 544].</li>
+                                [cite_start]<li>**Heritage Modes:** Explore styles inspired by Pharaonic, Nubian, Bedouin, and Mediterranean culture[cite: 545].</li>
+                                [cite_start]<li>**Family Management:** Use master accounts and shared lists for easy, coordinated family shopping[cite: 548].</li>
+                                [cite_start]<li>**Sustainability Tools:** Utilize eco-filters, carbon tracking, and options for clothing swaps and rentals[cite: 549].</li>
+                                [cite_start]<li>**Voice Search:** Search for items easily using Arabic voice commands[cite: 546].</li>
+                            </ul>
+                        </p>
+                    </div>
+                </div>
+
+
+                <h2 class="text-2xl font-medium text-glam-deep mt-8 mb-4 border-b border-glam-pale pb-2 flex items-center" id="ordering">
+                    <i class="fas fa-shopping-bag mr-2"></i> Ordering & Payments
+                </h2>
+                
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>How do I place an order?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            Simply browse our categories, click on a product to view details, select your size and color, and hit "Add to Bag." When ready, proceed to checkout from your shopping bag. You can checkout as a guest or create an account for faster service.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>What payment methods do you accept?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            We accept all major credit/debit cards (Visa, MasterCard), Fawry, and Cash on Delivery (COD) within select governorates in Egypt.
+                        </p>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-medium text-glam-deep mt-8 mb-4 border-b border-glam-pale pb-2 flex items-center" id="shipping">
+                    <i class="fas fa-shipping-fast mr-2"></i> Shipping & Delivery
+                </h2>
+
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>How long does delivery take?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            Delivery usually takes **3-5 business days** for Cairo and Giza, and **5-7 business days** for other governorates in Egypt. Delivery times may vary during peak seasons.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>How can I track my order?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            Once your order ships, you will receive a confirmation email containing a tracking number and a link to the courier's website. You can also view the tracking information in your Glamorize account dashboard.
+                        </p>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-medium text-glam-deep mt-8 mb-4 border-b border-glam-pale pb-2 flex items-center" id="returns">
+                    <i class="fas fa-exchange-alt mr-2"></i> Returns & Exchanges
+                </h2>
+
+                <div class="accordion-item bg-white rounded-xl shadow-md border border-glam-pale">
+                    <button class="accordion-title w-full text-left p-4 flex justify-between items-center text-gray-900 font-semibold hover:bg-glam-blush transition" onclick="toggleAccordion(this)">
+                        <span>What is your return policy?</span>
+                        <i class="fas fa-chevron-down text-glam-deep text-sm"></i>
+                    </button>
+                    <div class="accordion-content px-4">
+                        <p class="py-4 text-gray-700 border-t border-glam-pale/50">
+                            We offer a 14-day return and exchange policy from the date of delivery, provided the item is unused, unwashed, and still has all original tags attached. Some items (like innerwear) may be excluded for hygiene reasons. For full details, please visit our dedicated <a href="returnpolicy.html" class="text-glam-deep font-medium hover:underline">Returns & Refunds Policy</a> page.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12 p-6 bg-glam-light rounded-xl border border-glam-pale">
+                <p class="text-lg text-gray-700">Can't find your answer? </p>
+                <a href="contact.html" class="inline-block mt-2 px-6 py-2 bg-glam-deep text-white font-semibold rounded-full hover:bg-glam-soft transition-all duration-300">
+                    Contact Customer Service <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-glam-light border-t border-glam-pale py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">The Glamorize Story</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Journey</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Meet The Team</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Commitment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Explore</h3>
+                    <ul class="space-y-2">
+                        <li><a href="glamyai.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamy AI</a></li>
+                        <li><a href="categories.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Shop by Category</a></li>
+                        <li><a href="localbrands.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Local Brands</a></li>
+                        <li><a href="community.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamorize Community</a></li>
+                         <li><a href="workwithus.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Work with Glamorize</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Get In Touch</a></li>
+                        <li><a href="faq.html" class="text-gray-600 hover:text-glam-deep text-sm transition">FAQ</a></li>
+                        <li><a href="helpcentre.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="terms.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Terms & Conditions</a></li>
+                        <li><a href="privacy.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Privacy Policy</a></li>
+                        <li><a href="cookie.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-10 mr-2">
+                        <span class="text-xl font-light uppercase tracking-widest">Glamorize</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">Your style, your glam. Curating the best of Egyptian fashion.</p>
+                    <h3 class="text-gray-900 font-medium mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-pinterest text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-300 mt-8 pt-8 text-center">
+                <p class="text-gray-500 text-xs">Â© 2025 Glamorize. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="hanger-cart" aria-label="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count">0</span>
+    </button>
+    
+    <button id="backToTop" onclick="scrollToTop()"
+        class="fixed bottom-24 right-6 z-40 bg-glam-deep text-white p-3 rounded-full shadow-lg transition-all duration-500 ease-in-out translate-y-20 opacity-0 hover:bg-glam-soft hover:shadow-xl">
+        <i class="fa-solid fa-arrow-up text-lg"></i>
+    </button>
+
+    <script src="js/shared.js"></script>
+    <script src="js/faq.js"></script>
+</body>
+</html>

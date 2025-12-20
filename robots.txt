@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: /sitemap.xml
+
+# Optional: Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Disallow any temporary or private directories (if you have any)
+# Disallow: /admin/
+# Disallow: /temp/

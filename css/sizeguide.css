@@ -1,0 +1,201 @@
+
+        /* Custom Utilities */
+        body {
+            background-color: var(--glam-bg);
+            color: #1a1a1a;
+        }
+        
+        /* Sparkle hover effect */
+        .sparkle-container {
+            position: relative;
+        }
+        
+        .sparkle-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            opacity: 0;
+            z-index: 999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .sparkle-glow.active {
+            opacity: 1;
+        }
+        
+        /* Sparkle particles */
+        .sparkle-particle {
+            position: fixed;
+            pointer-events: none;
+            opacity: 0;
+            z-index: 998;
+            width: 20px;
+            height: 20px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23B169C9"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>');
+            background-size: contain;
+            background-repeat: no-repeat;
+            animation: sparkleAnim 2s ease-out forwards;
+        }
+        
+        @keyframes sparkleAnim {
+            0% {
+                opacity: 0;
+                transform: scale(0) rotate(0deg);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1) rotate(180deg);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0) rotate(360deg);
+            }
+        }
+        
+        /* Size chart tabs */
+        .tab-button {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .tab-button::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #E4BCEB;
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.3s ease-out;
+        }
+        
+        .tab-button.active::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+            background-color: #B169C9;
+        }
+        
+        /* Size guide cards */
+        .size-card {
+            transition: all 0.3s ease;
+        }
+        
+        .size-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Interactive size finder */
+        .size-option {
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        
+        .size-option:hover {
+            background-color: #F6DFF4;
+            transform: scale(1.05);
+        }
+        
+        .size-option.selected {
+            background-color: #E4BCEB;
+            border-color: #B169C9;
+        }
+        
+        /* Measurement guide */
+        .measurement-item {
+            transition: all 0.3s ease;
+        }
+        
+        .measurement-item:hover {
+            transform: translateX(5px);
+            color: #B169C9;
+        }
+        
+        /* Pulse animation */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        /* Gradient text */
+        .gradient-text {
+            background: linear-gradient(135deg, #B169C9 0%, #D09ADD 50%, #E4BCEB 100%);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradient 5s ease infinite;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Body type selector */
+        .body-type {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .body-type:hover {
+            transform: translateY(-3px);
+        }
+        
+        .body-type.active {
+            background-color: #E4BCEB;
+            color: #B169C9;
+        }
+        
+        /* Size comparison slider */
+        .comparison-slider {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .comparison-slider::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, #F6DFF4 0%, #F6DFF4 50%, #E4BCEB 50%, #E4BCEB 100%);
+            z-index: 1;
+        }
+        
+        .comparison-slider .slider {
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Fit tips */
+        .tip-card {
+            transition: all 0.3s ease;
+        }
+        
+        .tip-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+    

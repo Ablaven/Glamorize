@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shipping and delivery info for Glamorize — timelines, fees, tracking, and policy details.">
+
+    <link rel="canonical" href="shippinginfo.html">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Glamorize | Shipping & Delivery">
+    <meta property="og:description" content="Shipping and delivery info for Glamorize — timelines, fees, tracking, and policy details.">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:url" content="shippinginfo.html">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Glamorize | Shipping & Delivery">
+    <meta name="twitter:description" content="Shipping and delivery info for Glamorize — timelines, fees, tracking, and policy details.">
+    <meta name="twitter:image" content="logo.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+<title>Glamorize | Shipping & Delivery</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="js/tailwind-config.js"></script>
+
+    <link rel="stylesheet" href="css/shippinginfo.css">
+    <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="antialiased">
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+
+
+
+            <div class="sparkle-glow" id="sparkleGlow"></div>
+
+    <header id="main-header" class="fixed top-0 w-full z-50 bg-glam-light/90 backdrop-blur-sm border-b border-glam-pale transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="flex items-center">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-14 mr-2">
+                        <span class="text-2xl font-light tracking-widest uppercase hover:text-glam-deep transition-colors">Glamorize</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Our Story</a>
+                    <a href="glamyai.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Glamy AI</a>
+                    <a href="categories.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Categories</a>
+                    <a href="localbrands.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Local Brands</a>
+                    <a href="community.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Community</a>
+                    <a href="contact.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-6">
+                    <button onclick="toggleSearch()" class="text-gray-800 hover:text-glam-deep transition hidden sm:block" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                    </button>
+
+                    <div class="relative hidden sm:block">
+  <button id="profile-menu-button" type="button" class="text-gray-800 hover:text-glam-deep transition" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" onclick="toggleProfileMenu()" aria-label="Account">
+    <i class="fa-regular fa-user text-lg"></i>
+  </button>
+  <div id="profile-menu" class="profile-menu hidden" role="menu" aria-labelledby="profile-menu-button">
+    <a href="login.html" role="menuitem" class="profile-menu-item">Log In</a>
+    <a href="signup.html" role="menuitem" class="profile-menu-item">Sign Up</a>
+  </div>
+</div>
+
+                    <a href="#" class="text-gray-800 hover:text-glam-deep transition" id="sparkleIcon" aria-label="Sparkle">
+                        <img src="Glam.png" alt="Sparkle" class="h-10 w-10">
+                    </a>
+
+                    <button id="mobile-menu-button" class="md:hidden text-gray-800" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="search-bar" class="hidden absolute top-full left-0 w-full bg-white border-b border-glam-pale py-4 px-6 shadow-sm">
+            <div class="max-w-3xl mx-auto flex items-center border-b border-gray-300 pb-2">
+                <input type="text" placeholder="Search for collections, brands, or vibes..." class="w-full outline-none text-lg text-gray-600 bg-transparent placeholder-gray-300 font-light">
+                <button class="text-glam-deep uppercase text-xs font-bold tracking-wider">Search</button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-b border-gray-200">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
+                <a href="index.html" class="block py-2 text-gray-800 hover:text-glam-deep">Our Story</a>
+                <a href="glamyai.html" class="block py-2 text-gray-800 hover:text-glam-deep">Glamy AI</a>
+                <a href="categories.html" class="block py-2 text-gray-800 hover:text-glam-deep">Categories</a>
+                <a href="localbrands.html" class="block py-2 text-gray-800 hover:text-glam-deep">Local Brands</a>
+                <a href="community.html" class="block py-2 text-gray-800 hover:text-glam-deep">Community</a>
+                <a href="contact.html" class="block py-2 text-gray-800 hover:text-glam-deep">Contact</a>
+                <div class="pt-4 w-full flex flex-col items-center gap-2">
+                    <a href="login.html" class="w-full max-w-xs text-center py-2 border border-glam-pale rounded-lg text-gray-800 hover:text-glam-deep hover:border-glam-deep transition">Log In</a>
+                    <a href="signup.html" class="w-full max-w-xs text-center py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="pt-24 pb-16">
+        <!-- Page Title -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-5xl font-light mb-4 gradient-text">Shipping & Delivery</h1>
+                <p class="text-gray-500 text-sm uppercase tracking-wide">Get your glam delivered</p>
+            </div>
+        </div>
+
+        <!-- Shipping Options -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-6 shadow-sm hover-lift">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                            <i class="fas fa-bolt text-glam-deep"></i>
+                        </div>
+                        <h3 class="text-xl font-medium">Express</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Get your glam in 1-2 business days</p>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Order before 12 PM</li>
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Track in real-time</li>
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Free on orders over 500 EGP</li>
+                    </ul>
+                    <div class="mt-6">
+                        <span class="text-2xl font-bold text-glam-deep">45 EGP</span>
+                        <span class="text-gray-500 text-sm ml-2">Standard rate</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm hover-lift border-2 border-glam-pale">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-glam-pale flex items-center justify-center mr-4">
+                            <i class="fas fa-truck text-glam-deep"></i>
+                        </div>
+                        <h3 class="text-xl font-medium">Standard</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Your glam arrives in 3-5 business days</p>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Order anytime</li>
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Track your package</li>
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Always free shipping</li>
+                    </ul>
+                    <div class="mt-6">
+                        <span class="text-2xl font-bold text-glam-deep">FREE</span>
+                        <span class="text-gray-500 text-sm ml-2">On all orders</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-sm hover-lift">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-glam-light flex items-center justify-center mr-4">
+                            <i class="fas fa-gift text-glam-deep"></i>
+                        </div>
+                        <h3 class="text-xl font-medium">Gift Wrapping</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Special delivery with personalized touch</p>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Premium packaging</li>
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Custom message included</li>
+                        <li class="flex items-center"><i class="fas fa-check text-glam-deep mr-2"></i> Surprise unboxing experience</li>
+                    </ul>
+                    <div class="mt-6">
+                        <span class="text-2xl font-bold text-glam-deep">25 EGP</span>
+                        <span class="text-gray-500 text-sm ml-2">Per order</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shipping Process -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <h2 class="text-3xl font-light text-gray-900 mb-8 text-center">How It Works</h2>
+            <div class="bg-white rounded-xl p-8 shadow-sm">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-glam-light flex items-center justify-center">
+                            <i class="fas fa-shopping-bag text-glam-deep text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-medium mb-2">You Order</h3>
+                        <p class="text-gray-600 text-sm">Browse our curated collection and place your order</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-glam-light flex items-center justify-center">
+                            <i class="fas fa-box text-glam-deep text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-medium mb-2">We Pack</h3>
+                        <p class="text-gray-600 text-sm">Your glam is carefully packaged with love</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-glam-light flex items-center justify-center">
+                            <i class="fas fa-shipping-fast text-glam-deep text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-medium mb-2">We Ship</h3>
+                        <p class="text-gray-600 text-sm">Your package is on its way to you</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-glam-light flex items-center justify-center">
+                            <i class="fas fa-heart text-glam-deep text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-medium mb-2">You Enjoy</h3>
+                        <p class="text-gray-600 text-sm">Unbox your glam and feel fabulous</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tracking Section -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <h2 class="text-3xl font-light text-gray-900 mb-8 text-center">Track Your Order</h2>
+            <div class="bg-white rounded-xl p-8 shadow-sm">
+                <div class="max-w-2xl mx-auto">
+                    <div class="flex flex-col md:flex-row gap-4 mb-8">
+                        <input type="text" placeholder="Order number" class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-glam-deep">
+                        <input type="text" placeholder="Email or phone" class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-glam-deep">
+                        <button class="px-8 py-3 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Track</button>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="absolute left-0 top-0 w-full h-1 bg-gray-200"></div>
+                        <div class="relative flex justify-between">
+                            <div class="timeline-dot active flex flex-col items-center">
+                                <div class="w-12 h-12 rounded-full bg-glam-deep flex items-center justify-center text-white mb-2 z-10">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="text-sm font-medium">Order Placed</span>
+                                <span class="text-xs text-gray-500">Dec 10, 2023</span>
+                            </div>
+                            
+                            <div class="timeline-dot active flex flex-col items-center">
+                                <div class="w-12 h-12 rounded-full bg-glam-deep flex items-center justify-center text-white mb-2 z-10">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="text-sm font-medium">Processing</span>
+                                <span class="text-xs text-gray-500">Dec 11, 2023</span>
+                            </div>
+                            
+                            <div class="timeline-dot active flex flex-col items-center">
+                                <div class="w-12 h-12 rounded-full bg-glam-deep flex items-center justify-center text-white mb-2 z-10">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="text-sm font-medium">Shipped</span>
+                                <span class="text-xs text-gray-500">Dec 12, 2023</span>
+                            </div>
+                            
+                            <div class="timeline-dot flex flex-col items-center">
+                                <div class="w-12 h-12 rounded-full bg-gray-300 flex items-center justify-center text-white mb-2 z-10">
+                                    <i class="fas fa-truck"></i>
+                                </div>
+                                <span class="text-sm font-medium">Out for Delivery</span>
+                                <span class="text-xs text-gray-500">Expected Dec 15</span>
+                            </div>
+                            
+                            <div class="timeline-dot flex flex-col items-center">
+                                <div class="w-12 h-12 rounded-full bg-gray-300 flex items-center justify-center text-white mb-2 z-10">
+                                    <i class="fas fa-box"></i>
+                                </div>
+                                <span class="text-sm font-medium">Delivered</span>
+                                <span class="text-xs text-gray-500">Expected Dec 15</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+            <h2 class="text-3xl font-light text-gray-900 mb-8 text-center">Frequently Asked Questions</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <div class="border-b border-gray-100">
+                        <button onclick="toggleAccordion(0)" class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-glam-light/50 transition">
+                            <span class="font-medium">How long does standard shipping take?</span>
+                            <i class="fas fa-chevron-down transition-transform" id="accordion-icon-0"></i>
+                        </button>
+                        <div class="accordion-content px-6 pb-4" id="accordion-content-0">
+                            <p class="text-gray-600">Standard shipping typically takes 3-5 business days within Egypt. For international orders, delivery times vary by location but generally range from 7-14 business days.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border-b border-gray-100">
+                        <button onclick="toggleAccordion(1)" class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-glam-light/50 transition">
+                            <span class="font-medium">Can I track my order?</span>
+                            <i class="fas fa-chevron-down transition-transform" id="accordion-icon-1"></i>
+                        </button>
+                        <div class="accordion-content px-6 pb-4" id="accordion-content-1">
+                            <p class="text-gray-600">Yes! Once your order ships, you'll receive a tracking number via email. You can use this number to track your package on our website or the carrier's site.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border-b border-gray-100">
+                        <button onclick="toggleAccordion(2)" class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-glam-light/50 transition">
+                            <span class="font-medium">Do you ship internationally?</span>
+                            <i class="fas fa-chevron-down transition-transform" id="accordion-icon-2"></i>
+                        </button>
+                        <div class="accordion-content px-6 pb-4" id="accordion-content-2">
+                            <p class="text-gray-600">Yes, we ship to most countries worldwide! International shipping rates vary by destination and will be calculated at checkout. Please note that international orders may be subject to customs fees.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border-b border-gray-100">
+                        <button onclick="toggleAccordion(3)" class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-glam-light/50 transition">
+                            <span class="font-medium">What payment methods do you accept?</span>
+                            <i class="fas fa-chevron-down transition-transform" id="accordion-icon-3"></i>
+                        </button>
+                        <div class="accordion-content px-6 pb-4" id="accordion-content-3">
+                            <p class="text-gray-600">We accept all major credit cards, debit cards, and popular digital payment methods including PayPal, Apple Pay, and Google Pay. All transactions are secure and encrypted.</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <button onclick="toggleAccordion(4)" class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-glam-light/50 transition">
+                            <span class="font-medium">How do returns work?</span>
+                            <i class="fas fa-chevron-down transition-transform" id="accordion-icon-4"></i>
+                        </button>
+                        <div class="accordion-content px-6 pb-4" id="accordion-content-4">
+                            <p class="text-gray-600">We offer free returns within 30 days of delivery. Simply initiate a return through your account, package the item, and drop it off at any designated pickup point. Refunds are processed within 5-7 business days after we receive the item.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-glam-deep to-glam-soft rounded-xl p-8 text-white">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl font-light mb-4">Still Have Questions?</h2>
+                    <p class="mb-8 opacity-90">Our glam squad is here to help with any shipping inquiries</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="mailto:shipping@glamorize.com" class="px-6 py-3 bg-white text-glam-deep rounded-lg font-medium hover:bg-glam-light transition">
+                            <i class="fas fa-envelope mr-2"></i> Email Us
+                        </a>
+                        <a href="tel:+201234567890" class="px-6 py-3 bg-white/20 backdrop-blur-sm text-white rounded-lg font-medium hover:bg-white/30 transition">
+                            <i class="fas fa-phone mr-2"></i> Call Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-glam-light border-t border-glam-pale py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">The Glamorize Story</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Journey</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Meet The Team</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Commitment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Explore</h3>
+                    <ul class="space-y-2">
+                        <li><a href="glamyai.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamy AI</a></li>
+                        <li><a href="categories.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Shop by Category</a></li>
+                        <li><a href="localbrands.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Local Brands</a></li>
+                        <li><a href="community.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamorize Community</a></li>
+                         <li><a href="workwithus.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Work with Glamorize</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Get In Touch</a></li>
+                        <li><a href="faq.html" class="text-gray-600 hover:text-glam-deep text-sm transition">FAQ</a></li>
+                        <li><a href="helpcentre.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="terms.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Terms & Conditions</a></li>
+                        <li><a href="privacy.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Privacy Policy</a></li>
+                        <li><a href="cookie.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-10 mr-2">
+                        <span class="text-xl font-light uppercase tracking-widest">Glamorize</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">Your style, your glam. Curating the best of Egyptian fashion.</p>
+                    <h3 class="text-gray-900 font-medium mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-pinterest text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-300 mt-8 pt-8 text-center">
+                <p class="text-gray-500 text-xs">Â© 2025 Glamorize. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/shared.js"></script>
+    <script src="js/shippinginfo.js"></script>
+</body>
+</html>

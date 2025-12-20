@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Partner with Glamorize — grow your local brand with our community and marketplace.">
+
+    <link rel="canonical" href="workwithus.html">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Partner with Glamorize | Grow Your Local Brand">
+    <meta property="og:description" content="Partner with Glamorize — grow your local brand with our community and marketplace.">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:url" content="workwithus.html">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Partner with Glamorize | Grow Your Local Brand">
+    <meta name="twitter:description" content="Partner with Glamorize — grow your local brand with our community and marketplace.">
+    <meta name="twitter:image" content="logo.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+<title>Partner with Glamorize | Grow Your Local Brand</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="js/tailwind-config.js"></script>
+
+    <link rel="stylesheet" href="css/workwithus.css">
+    <link rel="stylesheet" href="css/shared.css">
+</head>
+<body class="antialiased">
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+
+
+
+            <header id="main-header" class="fixed top-0 w-full z-50 bg-glam-light/90 backdrop-blur-sm border-b border-glam-pale transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="flex items-center">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-14 mr-2">
+                        <span class="text-2xl font-light tracking-widest uppercase hover:text-glam-deep transition-colors">Glamorize</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Our Story</a>
+                    <a href="glamyai.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Glamy AI</a>
+                    <a href="categories.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Categories</a>
+                    <a href="localbrands.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Local Brands</a>
+                    <a href="community.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Community</a>
+                    <a href="contact.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-6">
+                    <button onclick="toggleSearch()" class="text-gray-800 hover:text-glam-deep transition hidden sm:block" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                    </button>
+
+                    <div class="relative hidden sm:block">
+  <button id="profile-menu-button" type="button" class="text-gray-800 hover:text-glam-deep transition" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" onclick="toggleProfileMenu()" aria-label="Account">
+    <i class="fa-regular fa-user text-lg"></i>
+  </button>
+  <div id="profile-menu" class="profile-menu hidden" role="menu" aria-labelledby="profile-menu-button">
+    <a href="login.html" role="menuitem" class="profile-menu-item">Log In</a>
+    <a href="signup.html" role="menuitem" class="profile-menu-item">Sign Up</a>
+  </div>
+</div>
+
+                    <a href="#" class="text-gray-800 hover:text-glam-deep transition" id="sparkleIcon" aria-label="Sparkle">
+                        <img src="Glam.png" alt="Sparkle" class="h-10 w-10">
+                    </a>
+
+                    <button id="mobile-menu-button" class="md:hidden text-gray-800" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="search-bar" class="hidden absolute top-full left-0 w-full bg-white border-b border-glam-pale py-4 px-6 shadow-sm">
+            <div class="max-w-3xl mx-auto flex items-center border-b border-gray-300 pb-2">
+                <input type="text" placeholder="Search for collections, brands, or vibes..." class="w-full outline-none text-lg text-gray-600 bg-transparent placeholder-gray-300 font-light">
+                <button class="text-glam-deep uppercase text-xs font-bold tracking-wider">Search</button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-b border-gray-200">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
+                <a href="index.html" class="block py-2 text-gray-800 hover:text-glam-deep">Our Story</a>
+                <a href="glamyai.html" class="block py-2 text-gray-800 hover:text-glam-deep">Glamy AI</a>
+                <a href="categories.html" class="block py-2 text-gray-800 hover:text-glam-deep">Categories</a>
+                <a href="localbrands.html" class="block py-2 text-gray-800 hover:text-glam-deep">Local Brands</a>
+                <a href="community.html" class="block py-2 text-gray-800 hover:text-glam-deep">Community</a>
+                <a href="contact.html" class="block py-2 text-gray-800 hover:text-glam-deep">Contact</a>
+                <div class="pt-4 w-full flex flex-col items-center gap-2">
+                    <a href="login.html" class="w-full max-w-xs text-center py-2 border border-glam-pale rounded-lg text-gray-800 hover:text-glam-deep hover:border-glam-deep transition">Log In</a>
+                    <a href="signup.html" class="w-full max-w-xs text-center py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="main-content" class="pt-24 pb-12 px-4 sm:px-6 lg:px-8 bg-glam-bg">
+        <div class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-16 bg-glam-blush/50 p-10 rounded-3xl shadow-lg border-2 border-glam-pale">
+                <div class="inline-block bg-glam-deep text-white text-xs px-3 py-1 rounded-full uppercase font-semibold mb-4 tracking-widest">PARTNERSHIP</div>
+                <h1 class="text-5xl font-light text-gray-900 mb-4">Beyond Glamorize</h1>
+                <p class="text-2xl font-medium text-glam-deep">
+                    A space for local brands to grow, connect, and be discovered.
+                </p>
+            </div>
+            
+            <div class="glam-separator"></div>
+
+            <div class="section-container">
+                <h2 class="text-3xl font-medium text-gray-800 mb-4 flex items-center">
+                    <i class="fa-solid fa-gem text-glam-deep mr-3"></i> Who We Are
+                </h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Glamorize is a fashion-tech platform built to connect style-conscious users with curated local brands. We focus on styling, discovery, and community â€” allowing fashion to be experienced through real looks, real people, and real creativity.
+                </p>
+                <div class="p-4 bg-glam-pale/50 rounded-lg border border-glam-soft">
+                    <p class="text-lg font-semibold text-glam-deep">Our goal is simple:</p>
+                    <p class="text-gray-700">to support local brands by giving them visibility inside a modern, style-driven digital space.</p>
+                </div>
+            </div>
+            
+            <div class="glam-separator"></div>
+            
+            <div class="section-container">
+                <h2 class="text-3xl font-medium text-gray-800 mb-8 flex items-center">
+                    <i class="fa-solid fa-rocket text-glam-deep mr-3"></i> Why Partner With Glamorize
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-palette text-glam-deep text-2xl mb-2"></i>
+                        <p class="font-semibold text-gray-800">Contextual Discovery</p>
+                        <p class="text-sm text-gray-600">Your products appear inside styled looks, not just isolated product grids.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-users-viewfinder text-glam-deep text-2xl mb-2"></i>
+                        <p class="font-semibold text-gray-800">Targeted Audience</p>
+                        <p class="text-sm text-gray-600">You reach a trend-setting Gen Z and young Millennial audience.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-cube text-glam-deep text-2xl mb-2"></i>
+                        <p class="font-semibold text-gray-800">Curated Ecosystem</p>
+                        <p class="text-sm text-gray-600">Your brand becomes part of a curated fashion and lifestyle experience.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-bullseye text-glam-deep text-2xl mb-2"></i>
+                        <p class="font-semibold text-gray-800">High Visibility</p>
+                        <p class="text-sm text-gray-600">You gain visibility through AI styling, community posts, and content-driven discovery.</p>
+                    </div>
+                </div>
+                
+                <p class="text-lg text-center font-medium text-gray-700 mt-6 pt-4 border-t border-glam-pale">
+                    We believe local fashion deserves to be seen properly.
+                </p>
+            </div>
+            
+            <div class="section-container">
+                <h2 class="text-3xl font-medium text-gray-800 mb-8 flex items-center">
+                    <i class="fa-solid fa-list-check text-glam-deep mr-3"></i> How It Works
+                </h2>
+                
+                <div class="space-y-6 md:space-y-12 relative pb-4">
+                    
+                    <div class="hidden md:block absolute left-0 top-0 bottom-0 w-1 bg-glam-pale/50 ml-4"></div>
+
+                    <div class="step-card ml-8 md:ml-12">
+                        <span class="step-number">1</span>
+                        <h4 class="font-bold text-gray-900 text-lg">Apply to Join</h4>
+                        <p class="text-gray-600">Brands submit their application detailing their identity and product catalogue.</p>
+                    </div>
+                    
+                    <div class="step-card ml-8 md:ml-12">
+                        <span class="step-number">2</span>
+                        <h4 class="font-bold text-gray-900 text-lg">Review & Selection</h4>
+                        <p class="text-gray-600">Our team carefully reviews the brand's aesthetic, quality, and originality.</p>
+                    </div>
+                    
+                    <div class="step-card ml-8 md:ml-12">
+                        <span class="step-number">3</span>
+                        <h4 class="font-bold text-gray-900 text-lg">Integration & Feature</h4>
+                        <p class="text-gray-600">Selected items are integrated into the platform and promoted inside user looks and categories.</p>
+                    </div>
+                    
+                    <div class="step-card ml-8 md:ml-12">
+                        <span class="step-number">4</span>
+                        <h4 class="font-bold text-gray-900 text-lg">Discovery & Purchase</h4>
+                        <p class="text-gray-600">Users discover and purchase products through Glamorize, fueling your brand's growth.</p>
+                    </div>
+
+                    <div class="mb-8"></div> <!-- Added space between the two sections -->
+
+                </div>
+            
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                
+                <div class="section-container">
+                    <h3 class="text-2xl font-medium text-gray-800 mb-4 flex items-center">
+                        <i class="fa-solid fa-handshake text-glam-deep mr-2"></i> Our Partnership Approach
+                    </h3>
+                    <p class="text-gray-600 mb-4">
+                        At Glamorize, we believe in flexible and transparent collaboration.
+                    </p>
+                    <div class="p-4 bg-glam-pale/30 rounded-lg">
+                        <p class="text-sm text-gray-700 font-medium">
+                            We work closely with each brand to build a partnership model that aligns with both visions. Commercial details and collaboration structures are discussed privately after approval to ensure fairness and clarity.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="section-container">
+                    <h3 class="text-2xl font-medium text-gray-800 mb-4 flex items-center">
+                        <i class="fa-solid fa-magnifying-glass-chart text-glam-deep mr-2"></i> What We Look For
+                    </h3>
+                    <p class="text-gray-600 mb-4">
+                        To keep Glamorize curated and authentic, we partner with brands that have:
+                    </p>
+                    <ul class="criteria-list text-sm">
+                        <li><i class="fa-solid fa-fingerprint"></i> A clear brand identity and aesthetic.</li>
+                        <li><i class="fa-solid fa-tag"></i> Original, locally-produced fashion items.</li>
+                        <li><i class="fa-solid fa-camera"></i> Quality visuals and product presentation.</li>
+                        <li><i class="fa-solid fa-globe"></i> An active digital presence (website or social media).</li>
+                        <li><i class="fa-solid fa-lightbulb"></i> A passion for creativity and community.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center mt-16 bg-glam-deep p-10 rounded-2xl shadow-2xl">
+                <h2 class="text-3xl font-light text-white mb-4">Apply to Join Glamorize</h2>
+                <p class="text-lg text-glam-light mb-6">
+                    Interested in becoming part of the Glamorize ecosystem?
+                </p>
+                <a href="#" class="inline-block bg-white text-glam-deep text-lg font-bold px-10 py-4 rounded-full shadow-lg transition-all duration-300 hover:bg-glam-blush hover:scale-105">
+                    ðŸ‘‰ Apply to Join Glamorize
+                </a>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <footer class="bg-glam-light border-t border-glam-pale py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">The Glamorize Story</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Journey</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Meet The Team</a></li>
+                        <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Commitment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Explore</h3>
+                    <ul class="space-y-2">
+                        <li><a href="glamyai.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamy AI</a></li>
+                        <li><a href="categories.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Shop by Category</a></li>
+                        <li><a href="localbrands.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Local Brands</a></li>
+                        <li><a href="community.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamorize Community</a></li>
+                         <li><a href="workwithus.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Work with Glamorize</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Get In Touch</a></li>
+                        <li><a href="faq.html" class="text-gray-600 hover:text-glam-deep text-sm transition">FAQ</a></li>
+                        <li><a href="helpcentre.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Help Center</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-gray-900 font-medium mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="terms.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Terms & Conditions</a></li>
+                        <li><a href="privacy.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Privacy Policy</a></li>
+                        <li><a href="cookie.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <img src="logo.png" alt="Glamorize Logo" class="h-10 w-10 mr-2">
+                        <span class="text-xl font-light uppercase tracking-widest">Glamorize</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">Your style, your glam. Curating the best of Egyptian fashion.</p>
+                    <h3 class="text-gray-900 font-medium mb-4">Connect With Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-pinterest text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-glam-deep transition">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-300 mt-8 pt-8 text-center">
+                <p class="text-gray-500 text-xs">Â© 2025 Glamorize. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="hanger-cart" aria-label="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count">0</span>
+    </button>
+    
+    <button id="backToTop" onclick="scrollToTop()"
+        class="fixed bottom-24 right-6 z-40 bg-glam-deep text-white p-3 rounded-full shadow-lg transition-all duration-500 ease-in-out translate-y-20 opacity-0 hover:bg-glam-soft hover:shadow-xl">
+        <i class="fa-solid fa-arrow-up text-lg"></i>
+    </button>
+
+    <script src="js/shared.js"></script>
+    <script src="js/workwithus.js"></script>
+</body>
+</html>

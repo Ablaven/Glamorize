@@ -1,0 +1,109 @@
+
+        /* --- General Styles (Copied from Pages) --- */
+        body {
+            background-color: var(--glam-bg);
+            color: #1a1a1a;
+        }
+        
+        /* Underline animation for links */
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        .hover-underline-animation::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #B169C9;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .hover-underline-animation:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+        
+        /* --- Animation Keyframes for the Glam Icon (The Sparkle Effect) --- */
+        @keyframes sparkle-pulse {
+            0% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 4px #D09ADD); }
+            50% { transform: scale(1.1); opacity: 0.8; filter: drop-shadow(0 0 10px #B169C9); }
+            100% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 4px #D09ADD); }
+        }
+
+        /* Class to apply the ongoing Glam effect */
+        .glam-icon-active {
+            animation: sparkle-pulse 2s infinite ease-in-out;
+        }
+        
+        /* Style for the alphabetical sidebar index items */
+        .brand-list-item {
+            @apply block py-1 px-4 text-sm text-gray-700 hover:bg-glam-blush hover:text-glam-deep transition-colors cursor-pointer rounded-sm;
+        }
+        
+        /* Hero image styling (3 Top Partners) */
+        .hero-card {
+            /* Responsive height (mobile-friendly) */
+            min-height: clamp(260px, 60vw, 500px); /* was fixed 500px */
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            border-radius: 1rem;
+        }
+        .hero-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .hero-text {
+            color: white;
+            font-size: 3rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+        
+        /* Scrollbar styling for brand list */
+        .brand-list-container {
+            max-height: 70vh; /* Adjust height based on viewport */
+            overflow-y: auto;
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+        .brand-list-container::-webkit-scrollbar {
+            display: none; /* Chrome, Safari and Opera */
+        }
+        
+        /* Card for brand items */
+        .product-card {
+            @apply bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl relative;
+        }
+
+        /* Sparkle Icon/Button (Glamorize Icon - replaces the heart for saved items) */
+        .glam-icon-button {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--glam-surface);
+            border-radius: 50%;
+            padding: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease;
+            cursor: pointer;
+            line-height: 0; /* Ensures image is centered */
+        }
+        .glam-icon-button:hover {
+            transform: scale(1.1);
+        }
+        .glam-icon-button img {
+            height: 20px;
+            width: 20px;
+        }
+        
+        /* Fixed Buttons */

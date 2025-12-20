@@ -1,0 +1,112 @@
+
+        /* Exact Styles from Homepage */
+        body {
+            background-color: var(--glam-bg);
+            color: #1a1a1a;
+        }
+        
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        .hover-underline-animation::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #B169C9;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .hover-underline-animation:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+
+
+        .sparkle-particle {
+            position: fixed;
+            pointer-events: none;
+            opacity: 0;
+            z-index: 998;
+            width: 20px;
+            height: 20px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23B169C9"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>');
+            background-size: contain;
+            background-repeat: no-repeat;
+            animation: sparkleAnim 2s ease-out forwards;
+        }
+        
+        @keyframes sparkleAnim {
+            0% { opacity: 0; transform: scale(0) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1) rotate(180deg); }
+            100% { opacity: 0; transform: scale(0) rotate(360deg); }
+        }
+
+        /* Category Specific Styles */
+        .category-card {
+            position: relative;
+            /* Responsive height: stays tall on desktop, shrinks on mobile */
+            min-height: clamp(260px, 55vw, 450px);
+            border-radius: 4px; /* Matching the subtle rounded look of homepage images */
+            overflow: hidden;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease, background-image 1.2s ease-in-out;
+        }
+        .category-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 2rem;
+            transition: background 0.3s ease;
+        }
+        .category-card:hover .category-overlay {
+            background: linear-gradient(to top, rgba(177, 105, 201, 0.4) 0%, transparent 100%);
+        }
+
+        /* Men-style category tiles (used for Women's Accessories tile) */
+        .category-box {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.5s ease;
+        }
+
+        .category-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+            z-index: -1;
+        }
+
+        .category-box:hover::before {
+            transform: scale(1.1);
+        }
+
+        .category-box::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.7));
+            z-index: -1;
+        }
+
+        .accessories-box::before {
+            background-image: url('https://images.unsplash.com/photo-1524863479829-916d8e77f114?q=80&w=1974&auto=format&fit=crop');
+        }
+    

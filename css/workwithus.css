@@ -1,0 +1,88 @@
+
+        /* --- General Styles --- */
+        body {
+            background-color: var(--glam-bg);
+            color: #1a1a1a;
+        }
+        
+        /* Underline animation for links */
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        .hover-underline-animation::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #B169C9;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .hover-underline-animation:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+        
+        /* --- Glam Icon Permanent Pulse (Used for header/static icons) --- */
+        @keyframes sparkle-pulse {
+            0% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 4px #D09ADD); }
+            50% { transform: scale(1.1); opacity: 0.8; filter: drop-shadow(0 0 10px #B169C9); }
+            100% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 4px #D09ADD); }
+        }
+
+        .glam-icon-active {
+            animation: sparkle-pulse 2s infinite ease-in-out;
+        }
+        
+        /* --- PAGE-WIDE SPARKLE EFFECT ON HOVER (For main header icon) --- */
+        .sparkle-overlay-effect {
+            transition: all 0.5s ease-in-out;
+            background-color: #fcefff !important; 
+            box-shadow: 0 0 50px rgba(177, 105, 201, 0.8), 0 0 100px rgba(255, 255, 255, 0.5) inset; 
+        }
+
+        /* --- Partner Page Specific Styles --- */
+        .section-container {
+            @apply bg-white p-8 md:p-12 rounded-2xl shadow-xl mb-12 border-t-4 border-glam-pale;
+            transition: all 0.4s ease;
+        }
+        .section-container:hover {
+            box-shadow: 0 15px 30px rgba(177, 105, 201, 0.1);
+            border-top-color: #B169C9;
+        }
+
+        /* Decorative Separator Line */
+        .glam-separator {
+            height: 2px;
+            background: linear-gradient(to right, #B169C9, #D09ADD, #E4BCEB);
+            width: 100%;
+            margin: 2rem 0;
+            opacity: 0.5;
+        }
+        
+        /* Why Work With Glamorize - Card Grid */
+        .benefit-card {
+            @apply p-6 bg-glam-blush/40 rounded-xl transition-all duration-300 hover:bg-glam-blush hover:shadow-lg;
+        }
+        
+        /* How It Works - Steps */
+        .step-card {
+            @apply p-6 bg-white rounded-xl shadow-md border-l-4 border-glam-soft relative;
+        }
+        .step-card .step-number {
+            @apply absolute -left-4 top-1/2 transform -translate-y-1/2 w-8 h-8 flex items-center justify-center bg-glam-deep text-white rounded-full font-bold shadow-lg;
+        }
+
+        /* What We Look For - Criteria */
+        .criteria-list li {
+            @apply flex items-start mb-3;
+        }
+        .criteria-list i {
+            @apply text-glam-deep text-xl mr-3 mt-1 flex-shrink-0;
+        }
+
+    

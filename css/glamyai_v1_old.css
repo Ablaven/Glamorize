@@ -1,0 +1,273 @@
+/* Glamy AI (retro) page styles */
+
+:root {
+  --glamy-violet: #6A5ACD;
+  --glamy-pink: #FFB6C1;
+  --glamy-border: #000000;
+  --glamy-surface: #FFFFFF;
+  --glamy-screen: #F9F3FF;
+  --glamy-font: 'Courier New', monospace;
+}
+
+/* Keep the retro look contained to this page */
+.glmy-retro {
+  font-family: var(--glamy-font);
+}
+
+.glmy-title {
+  text-shadow: 2px 2px 0 var(--glamy-pink);
+}
+
+.glmy-retro-title-bar {
+  background-color: var(--glamy-violet);
+  color: #fff;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-family: var(--glamy-font);
+  border-bottom: 2px solid var(--glamy-border);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.glmy-retro-panel {
+  background-color: var(--glamy-surface);
+  border: 2px solid var(--glamy-border);
+  box-shadow: 4px 4px 0 0 var(--glamy-pink);
+}
+
+.glmy-retro-screen {
+  background-color: var(--glamy-screen);
+  border: 3px solid var(--glamy-border);
+  box-shadow: 8px 8px 0 0 var(--glamy-pink);
+  overflow: hidden;
+  position: relative;
+}
+
+.glmy-retro-button {
+  font-family: var(--glamy-font);
+  font-weight: 700;
+  border: 2px solid var(--glamy-border);
+  box-shadow: 3px 3px 0 0 var(--glamy-pink);
+  transition: transform .08s ease, box-shadow .08s ease;
+}
+
+.glmy-retro-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 0 var(--glamy-pink);
+}
+
+.glmy-retro-button.is-active {
+  background-color: #EBE6FF !important;
+  color: var(--glamy-violet) !important;
+}
+
+.glmy-mannequin-container {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.glmy-content-layer {
+  position: relative;
+  z-index: 5;
+  padding: 15px;
+}
+
+.glmy-carousel-row {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.glmy-row-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+}
+
+.glmy-row-label span {
+  margin-right: 6px;
+  color: gold;
+}
+
+.glmy-scroll-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.glmy-scroll-container::-webkit-scrollbar { display: none; }
+
+.glmy-item-box {
+  flex: 0 0 78px;
+  height: 78px;
+  background: #fff;
+  border: 1.5px solid #000;
+  box-shadow: 2px 2px 0 #ddd;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.glmy-item-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.glmy-item-box.is-selected {
+  outline: 3px solid var(--glamy-violet);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(255, 182, 193, 0.55);
+}
+
+.glmy-outfit-stage {
+  position: relative;
+  width: min(420px, 88%);
+  aspect-ratio: 3 / 5;
+  margin: 10px auto 0;
+}
+
+.glmy-mannequin-silhouette {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.18;
+  z-index: 1;
+}
+
+.glmy-outfit-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+  opacity: 0.95;
+  filter: contrast(1.03) saturate(1.05);
+  pointer-events: none;
+
+  /* Clip the layer to the silhouette */
+  -webkit-mask-image: url('silhouette.png');
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url('silhouette.png');
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+/* crude positioning per layer to feel like clothing placement */
+.glmy-layer-tops {
+  transform: translateY(-6%) scale(1.02);
+}
+
+.glmy-layer-bottoms {
+  transform: translateY(12%) scale(1.05);
+}
+
+.glmy-layer-shoes {
+  transform: translateY(30%) scale(1.08);
+  opacity: 0.9;
+}
+
+.glmy-toast {
+  position: sticky;
+  top: 10px;
+  z-index: 20;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 2px solid #000;
+  background: #fff;
+  box-shadow: 3px 3px 0 0 var(--glamy-pink);
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity .18s ease, transform .18s ease;
+}
+
+.glmy-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.glmy-finalize-panel {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.glmy-finalize-inner {
+  width: min(520px, 100%);
+  background: #fff;
+  border: 3px solid #000;
+  box-shadow: 8px 8px 0 0 var(--glamy-pink);
+  padding: 16px;
+}
+
+.glmy-finalize-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.glmy-finalize-text {
+  font-size: 0.85rem;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.glmy-finalize-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .glmy-outfit-stage {
+    width: 92%;
+  }
+}
+
+.glmy-nav-arrow {
+  position: absolute;
+  top: 60%;
+  transform: translateY(-50%);
+  background: var(--glamy-violet);
+  color: #fff;
+  border: 1.5px solid #000;
+  width: 28px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  font-weight: 700;
+  user-select: none;
+}
+
+.glmy-nav-arrow.left { left: -10px; }
+.glmy-nav-arrow.right { right: -10px; }
+
+.glmy-photo-carousel { overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; }
+.glmy-photo-card { border: 2px solid #000; box-shadow: 4px 4px 0 var(--glamy-pink); }
+
+@media (max-width: 640px) {
+  .glmy-nav-arrow.left { left: 0; }
+  .glmy-nav-arrow.right { right: 0; }
+}

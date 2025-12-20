@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="View and manage your Glamorize cart. Update quantities and proceed to checkout." />
+  <link rel="canonical" href="cart.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cart | Glamorize" />
+  <meta property="og:description" content="View and manage your Glamorize cart. Update quantities and proceed to checkout." />
+  <meta property="og:image" content="logo.png" />
+  <meta property="og:url" content="cart.html" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cart | Glamorize" />
+  <meta name="twitter:description" content="View and manage your Glamorize cart. Update quantities and proceed to checkout." />
+  <meta name="twitter:image" content="logo.png" />
+
+  <link rel="icon" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <title>Cart | Glamorize</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="css/shared.css" />
+</head>
+<body class="antialiased">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header (copied from other pages for consistency) -->
+  <header id="main-header" class="fixed top-0 w-full z-50 bg-glam-light/90 backdrop-blur-sm border-b border-glam-pale transition-all duration-300 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <div class="flex-shrink-0 flex items-center cursor-pointer">
+          <a href="index.html" class="flex items-center">
+            <img src="logo.png" alt="Glamorize Logo" class="h-10 w-14 mr-2" />
+            <span class="text-2xl font-light tracking-widest uppercase hover:text-glam-deep transition-colors">Glamorize</span>
+          </a>
+        </div>
+
+        <nav class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Our Story</a>
+          <a href="glamyai.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Glamy AI</a>
+          <a href="categories.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Categories</a>
+          <a href="localbrands.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Local Brands</a>
+          <a href="community.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Community</a>
+          <a href="contact.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Contact</a>
+        </nav>
+
+        <div class="flex items-center space-x-6">
+          <button onclick="toggleSearch()" class="text-gray-800 hover:text-glam-deep transition hidden sm:block" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass text-lg"></i>
+          </button>
+
+          <div class="relative hidden sm:block">
+            <button id="profile-menu-button" type="button" class="text-gray-800 hover:text-glam-deep transition" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" onclick="toggleProfileMenu()" aria-label="Account">
+              <i class="fa-regular fa-user text-lg"></i>
+            </button>
+            <div id="profile-menu" class="profile-menu hidden" role="menu" aria-labelledby="profile-menu-button">
+              <a href="login.html" role="menuitem" class="profile-menu-item">Log In</a>
+              <a href="signup.html" role="menuitem" class="profile-menu-item">Sign Up</a>
+            </div>
+          </div>
+
+          <a href="#" class="text-gray-800 hover:text-glam-deep transition" id="sparkleIcon" aria-label="Sparkle">
+            <img src="Glam.png" alt="Sparkle" class="h-10 w-10" />
+          </a>
+
+          <button id="mobile-menu-button" class="md:hidden text-gray-800" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="search-bar" class="hidden absolute top-full left-0 w-full bg-white border-b border-glam-pale py-4 px-6 shadow-sm">
+      <div class="max-w-3xl mx-auto flex items-center border-b border-gray-300 pb-2">
+        <input type="text" placeholder="Search for collections, brands, or vibes..." class="w-full outline-none text-lg text-gray-600 bg-transparent placeholder-gray-300 font-light" />
+        <button class="text-glam-deep uppercase text-xs font-bold tracking-wider">Search</button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-b border-gray-200">
+      <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
+        <a href="index.html" class="block py-2 text-gray-800 hover:text-glam-deep">Our Story</a>
+        <a href="glamyai.html" class="block py-2 text-gray-800 hover:text-glam-deep">Glamy AI</a>
+        <a href="categories.html" class="block py-2 text-gray-800 hover:text-glam-deep">Categories</a>
+        <a href="localbrands.html" class="block py-2 text-gray-800 hover:text-glam-deep">Local Brands</a>
+        <a href="community.html" class="block py-2 text-gray-800 hover:text-glam-deep">Community</a>
+        <a href="contact.html" class="block py-2 text-gray-800 hover:text-glam-deep">Contact</a>
+
+        <div class="pt-4 w-full flex flex-col items-center gap-2" id="mobile-auth-links">
+          <a href="login.html" class="w-full max-w-xs text-center py-2 border border-glam-pale rounded-lg text-gray-800 hover:text-glam-deep hover:border-glam-deep transition">Log In</a>
+          <a href="signup.html" class="w-full max-w-xs text-center py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="pt-24 pb-10 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="flex items-center justify-between mb-6">
+        <h1 class="text-3xl md:text-4xl font-light tracking-widest uppercase text-gray-900">Your Cart</h1>
+        <a href="itemspage.html" class="text-sm uppercase tracking-wide text-glam-deep hover:underline">Continue shopping</a>
+      </div>
+
+      <div id="cart-empty" class="hidden bg-white border border-gray-200 rounded-xl p-8 text-center">
+        <p class="text-gray-700">Your cart is empty.</p>
+        <a href="itemspage.html" class="inline-block mt-4 bg-glam-deep text-white px-5 py-3 rounded-lg hover:bg-glam-soft transition">Browse items</a>
+      </div>
+
+      <div id="cart-filled" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <section class="lg:col-span-8 bg-white border border-gray-200 rounded-xl overflow-hidden">
+          <div class="px-6 py-4 border-b border-gray-200 flex items-center justify-between">
+            <h2 class="font-medium text-gray-900">Items</h2>
+            <button id="cart-clear" class="text-sm text-gray-600 hover:text-red-600">Clear cart</button>
+          </div>
+
+          <div id="cart-items" class="divide-y divide-gray-200"></div>
+        </section>
+
+        <aside class="lg:col-span-4 bg-white border border-gray-200 rounded-xl p-6 h-fit">
+          <h2 class="font-medium text-gray-900">Summary</h2>
+          <div class="mt-4 space-y-2 text-sm">
+            <div class="flex justify-between"><span class="text-gray-600">Subtotal</span><span id="cart-subtotal" class="text-gray-900">0</span></div>
+            <div class="flex justify-between">
+              <span class="text-gray-600">Shipping <span class="text-xs text-gray-400">(Free over EGP 1500)</span></span>
+              <span id="cart-shipping" class="text-gray-900">0</span>
+            </div>
+            <div class="border-t border-gray-200 pt-3 flex justify-between font-medium"><span>Total</span><span id="cart-total">0</span></div>
+          </div>
+
+          <a href="checkout.html" id="cart-checkout" class="mt-5 block text-center bg-glam-deep text-white px-5 py-3 rounded-lg hover:bg-glam-soft transition">Proceed to checkout</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <button class="hanger-cart" aria-label="Cart">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span class="cart-count">0</span>
+  </button>
+
+  <script src="js/shared.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

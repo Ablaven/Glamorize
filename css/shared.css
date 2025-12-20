@@ -1,0 +1,206 @@
+/* Shared visual polish for Glamorize (light touch) */
+
+/* Mobile-friendly defaults */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Prevent accidental horizontal scroll on small screens */
+html, body { max-width: 100%; overflow-x: hidden; }
+
+/* Make media responsive by default */
+img, video, canvas, svg { max-width: 100%; height: auto; }
+
+/* Long strings/URLs shouldn’t blow up layouts */
+:where(p, li, a, h1, h2, h3, h4, h5, h6) { overflow-wrap: anywhere; }
+
+/* Better touch scrolling for horizontal scrollers (filters, carousels, etc.) */
+.no-scrollbar { -webkit-overflow-scrolling: touch; }
+
+:root {
+  --glam-deep: #B169C9;
+  --glam-soft: #D09ADD;
+  --glam-pale: #E4BCEB;
+  --glam-light: #F6DFF4;
+  /* Lighter, slightly lavender background to reduce harsh whitespace */
+  --glam-bg: #FBF7FD;
+
+  /* Soft tinted surfaces (cards/menus) instead of pure white */
+  --glam-surface: #FFFBFF;
+  --glam-surface-2: #FFF6FD;
+
+  --text: #1a1a1a;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  /* Subtle purple ambience across the whole site (very low contrast) */
+  background:
+    radial-gradient(900px circle at 15% 0%, rgba(208, 154, 221, 0.18), transparent 55%),
+    radial-gradient(700px circle at 85% 20%, rgba(228, 188, 235, 0.16), transparent 55%),
+    var(--glam-bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.55;
+}
+
+::selection {
+  background: rgba(208, 154, 221, 0.35);
+}
+
+/* Subtle site-wide link hover that doesn't fight Tailwind */
+a {
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 1px;
+}
+
+/* Slightly tint common Tailwind 'white' surfaces site-wide */
+/* This is intentionally subtle so it doesn't look "too purple" */
+.bg-white { background-color: var(--glam-surface) !important; }
+.bg-white\/70 { background-color: color-mix(in srgb, var(--glam-surface) 70%, transparent) !important; }
+.bg-white\/80 { background-color: color-mix(in srgb, var(--glam-surface) 80%, transparent) !important; }
+.bg-white\/90 { background-color: color-mix(in srgb, var(--glam-surface) 90%, transparent) !important; }
+
+/* Slightly nicer scrollbars (Chrome/Edge/Safari) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb {
+  background: rgba(177, 105, 201, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(177, 105, 201, 0.55);
+}
+
+/* Profile dropdown */
+.profile-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  min-width: 180px;
+  background: var(--glam-surface);
+  border: 1px solid rgba(177, 105, 201, 0.25);
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(26, 26, 26, 0.10);
+  padding: 8px;
+  z-index: 60;
+}
+.profile-menu-item {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+.profile-menu-item:hover {
+  background: rgba(228, 188, 235, 0.35);
+  color: var(--glam-deep);
+}
+
+/* Skip link (keyboard accessibility) */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 10px 14px;
+  background: var(--glam-surface);
+  border: 1px solid rgba(177, 105, 201, 0.35);
+  color: var(--text);
+  border-radius: 10px;
+  transform: translateY(-140%);
+  transition: transform .15s ease;
+  z-index: 1000;
+}
+.skip-link:focus { transform: translateY(0); }
+
+/* Subtle consistent focus ring */
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--glam-soft);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* Make the fixed header feel smoother across pages */
+#main-header {
+  /* Force consistent header look across all pages */
+  background-color: color-mix(in srgb, var(--glam-light) 90%, transparent);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: background-color .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+/* Slightly nicer default buttons */
+button {
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, color .15s ease;
+}
+button:active { transform: translateY(1px); }
+
+/* A tiny elevation helper for cards/sections that already have borders/shadows */
+.glam-elevate {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.glam-elevate:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(26, 26, 26, 0.08);
+}
+
+/* Shared floating cart button (bottom-left as requested) */
+/* Use higher specificity so it overrides per-page CSS */
+body .hanger-cart {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  left: auto;
+  z-index: 50;
+  background-color: var(--glam-deep);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(177, 105, 201, 0.35);
+  cursor: pointer;
+  border: none;
+}
+
+body .hanger-cart:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px rgba(177, 105, 201, 0.55);
+}
+
+body .hanger-cart i {
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: #ff4d6b;
+  color: #fff;
+  border-radius: 999px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Improve search bar input */
+#search-bar input {
+  caret-color: var(--glam-deep);
+}
+
+/* Reduce motion if user prefers */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

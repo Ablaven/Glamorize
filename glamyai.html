@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Glamy AI — a retro outfit builder. Layer pieces onto a silhouette and shop the vibe." />
+  <link rel="canonical" href="glamyai.html" />
+
+  <title>Glamy AI | Glamorize</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/glamyai.css" />
+</head>
+<body class="antialiased">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header (shared across site) -->
+  <header id="main-header" class="fixed top-0 w-full z-50 bg-glam-light/90 backdrop-blur-sm border-b border-glam-pale transition-all duration-300 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <div class="flex-shrink-0 flex items-center cursor-pointer">
+          <a href="index.html" class="flex items-center">
+            <img src="logo.png" alt="Glamorize Logo" class="h-10 w-14 mr-2" />
+            <span class="text-2xl font-light tracking-widest uppercase hover:text-glam-deep transition-colors">Glamorize</span>
+          </a>
+        </div>
+
+        <nav class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Our Story</a>
+          <a href="glamyai.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Glamy AI</a>
+          <a href="categories.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Categories</a>
+          <a href="localbrands.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Local Brands</a>
+          <a href="community.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Community</a>
+          <a href="contact.html" class="text-gray-800 hover:text-glam-deep text-sm uppercase tracking-wide hover-underline-animation">Contact</a>
+        </nav>
+
+        <div class="flex items-center space-x-6">
+          <button onclick="toggleSearch()" class="text-gray-800 hover:text-glam-deep transition hidden sm:block" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass text-lg"></i>
+          </button>
+
+          <div class="relative hidden sm:block">
+            <button id="profile-menu-button" type="button" class="text-gray-800 hover:text-glam-deep transition" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" onclick="toggleProfileMenu()" aria-label="Account">
+              <i class="fa-regular fa-user text-lg"></i>
+            </button>
+            <div id="profile-menu" class="profile-menu hidden" role="menu" aria-labelledby="profile-menu-button">
+              <a href="login.html" role="menuitem" class="profile-menu-item">Log In</a>
+              <a href="signup.html" role="menuitem" class="profile-menu-item">Sign Up</a>
+            </div>
+          </div>
+
+          <a href="#" class="text-gray-800 hover:text-glam-deep transition" id="sparkleIcon" aria-label="Sparkle">
+            <img src="Glam.png" alt="Sparkle" class="h-10 w-10" />
+          </a>
+
+          <button id="mobile-menu-button" class="md:hidden text-gray-800" onclick="toggleMobileMenu()" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="search-bar" class="hidden absolute top-full left-0 w-full bg-white border-b border-glam-pale py-4 px-6 shadow-sm">
+      <div class="max-w-3xl mx-auto flex items-center border-b border-gray-300 pb-2">
+        <input type="text" placeholder="Search for collections, brands, or vibes..." class="w-full outline-none text-lg text-gray-600 bg-transparent placeholder-gray-300 font-light" />
+        <button class="text-glam-deep uppercase text-xs font-bold tracking-wider">Search</button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-b border-gray-200">
+      <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
+        <a href="index.html" class="block py-2 text-gray-800 hover:text-glam-deep">Our Story</a>
+        <a href="glamyai.html" class="block py-2 text-gray-800 hover:text-glam-deep">Glamy AI</a>
+        <a href="categories.html" class="block py-2 text-gray-800 hover:text-glam-deep">Categories</a>
+        <a href="localbrands.html" class="block py-2 text-gray-800 hover:text-glam-deep">Local Brands</a>
+        <a href="community.html" class="block py-2 text-gray-800 hover:text-glam-deep">Community</a>
+        <a href="contact.html" class="block py-2 text-gray-800 hover:text-glam-deep">Contact</a>
+
+        <div class="pt-4 w-full flex flex-col items-center gap-2" id="mobile-auth-links">
+          <a href="login.html" class="w-full max-w-xs text-center py-2 border border-glam-pale rounded-lg text-gray-800 hover:text-glam-deep hover:border-glam-deep transition">Log In</a>
+          <a href="signup.html" class="w-full max-w-xs text-center py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <main id="main-content" class="pt-24 pb-8 px-4">
+      <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-8">
+        <h1 class="text-4xl md:text-5xl font-light tracking-widest uppercase text-gray-900 glmy2-title">GLAMY.AI — Styling Core</h1>
+        <p class="text-gray-600 mt-3">Pick a category, choose a piece, and watch it snap onto the silhouette. Save the look or shuffle a new vibe.</p>
+      </div>
+
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <aside class="lg:col-span-3 glmy2-panel">
+          <div class="glmy2-titlebar"><i class="fa-solid fa-layer-group mr-2"></i> Components</div>
+          <div class="p-4 space-y-3">
+            <p class="glmy2-micro">Select a category</p>
+
+            <div class="space-y-2">
+              <button type="button" class="glmy2-btn glmy2-btn-block glmy2-btn-ghost is-active" data-glmy2-category="tops" aria-pressed="true"><i class="fa-solid fa-shirt mr-2"></i>Tops</button>
+              <button type="button" class="glmy2-btn glmy2-btn-block glmy2-btn-ghost" data-glmy2-category="bottoms" aria-pressed="false"><i class="fa-solid fa-trousers mr-2"></i>Bottoms</button>
+              <button type="button" class="glmy2-btn glmy2-btn-block glmy2-btn-ghost" data-glmy2-category="shoes" aria-pressed="false"><i class="fa-solid fa-shoe-prints mr-2"></i>Shoes</button>
+            </div>
+
+            <hr class="border-gray-200" />
+
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" id="glmy2-shuffle" class="glmy2-btn glmy2-btn-primary"><i class="fa-solid fa-bolt mr-2"></i>Shuffle</button>
+              <button type="button" id="glmy2-save" class="glmy2-btn glmy2-btn-ghost"><i class="fa-solid fa-floppy-disk mr-2"></i>Save</button>
+              <button type="button" id="glmy2-load" class="glmy2-btn glmy2-btn-ghost" disabled title="No saved look yet"><i class="fa-solid fa-clock-rotate-left mr-2"></i>Load</button>
+              <button type="button" id="glmy2-download" class="glmy2-btn glmy2-btn-ghost"><i class="fa-solid fa-download mr-2"></i>Download</button>
+            </div>
+
+            <!-- Save Look Modal -->
+            <div id="glmy2-save-modal" class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
+              <div class="bg-white rounded-xl p-6 w-full max-w-md">
+                <h3 class="text-lg font-medium text-gray-900 mb-4">Save this look</h3>
+                <form id="glmy2-save-form">
+                  <div class="mb-4">
+                    <label class="block text-sm text-gray-700 mb-2" for="save-look-name">Give your look a name</label>
+                    <input id="save-look-name" name="name" required class="w-full p-3 border border-gray-300 rounded-lg" placeholder="My awesome look" />
+                  </div>
+                  <div class="flex gap-3">
+                    <button type="button" id="save-cancel" class="flex-1 px-4 py-2 border border-gray-200 rounded-lg hover:bg-gray-50 transition">Cancel</button>
+                    <button type="submit" class="flex-1 px-4 py-2 bg-glam-deep text-white rounded-lg hover:bg-glam-soft transition">Save</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <div class="glmy2-readout" aria-live="polite">
+              <div class="glmy2-readout-title">Current Look</div>
+              <div class="glmy2-readout-row"><span>Top:</span> <strong id="glmy2-label-tops">Classic Top</strong></div>
+              <div class="glmy2-readout-row"><span>Bottom:</span> <strong id="glmy2-label-bottoms">Straight Leg</strong></div>
+              <div class="glmy2-readout-row"><span>Shoes:</span> <strong id="glmy2-label-shoes">White Sneakers</strong></div>
+              <a id="glmy2-shop" href="itemspage.html" class="glmy2-link">Shop similar →</a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="lg:col-span-9 glmy2-screen">
+          <div class="glmy2-titlebar glmy2-titlebar-center">GLAMY — BUILD YOUR LOOK</div>
+
+          <div class="glmy2-stage">
+            <div class="glmy2-silhouette-wrap" aria-hidden="true">
+              <img src="silhouette.png" alt="" class="glmy2-silhouette" />
+              <canvas id="glmy2-canvas" class="glmy2-canvas" aria-hidden="true"></canvas>
+            </div>
+
+            <div id="glmy2-toast" class="glmy2-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+            <div class="glmy2-rows">
+              <div class="glmy2-row" data-row="tops">
+                <div class="glmy2-rowhead">
+                  <div class="glmy2-rowtitle"><span>✨</span> Tops</div>
+                </div>
+                <div class="glmy2-strip" role="list">
+                  <button class="glmy2-item is-selected" type="button" role="listitem" data-category="tops" data-name="Classic Top" data-img="Images/items/top.jpg">
+                    <img src="Images/items/top.jpg" alt="Classic Top" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="tops" data-name="Sweater" data-img="Images/items/sweater.jpg">
+                    <img src="Images/items/sweater.jpg" alt="Sweater" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="tops" data-name="Jacket" data-img="Images/items/jacket.jpg">
+                    <img src="Images/items/jacket.jpg" alt="Jacket" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="tops" data-name="Denim" data-img="Images/items/denim.jpg">
+                    <img src="Images/items/denim.jpg" alt="Denim" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="tops" data-name="Matching Set" data-img="Images/items/set.jpg">
+                    <img src="Images/items/set.jpg" alt="Matching Set" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="tops" data-name="Tee (alt 1)" data-img="Images/womencategories/tshirt2.jpg">
+                    <img src="Images/womencategories/tshirt2.jpg" alt="Tee alt" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="tops" data-name="Tee (alt 2)" data-img="Images/womencategories/tshirt3.jpg">
+                    <img src="Images/womencategories/tshirt3.jpg" alt="Tee alt 2" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="tops" data-name="Hoodie" data-img="Images/womencategories/hoodie.png">
+                    <img src="Images/womencategories/hoodie.png" alt="Hoodie" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="glmy2-row" data-row="bottoms">
+                <div class="glmy2-rowhead">
+                  <div class="glmy2-rowtitle"><span>✨</span> Bottoms</div>
+                </div>
+                <div class="glmy2-strip" role="list">
+                  <button class="glmy2-item is-selected" type="button" role="listitem" data-category="bottoms" data-name="Straight Leg" data-img="Images/pants/straightleg.jpg">
+                    <img src="Images/pants/straightleg.jpg" alt="Straight Leg" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="bottoms" data-name="Wide Leg" data-img="Images/pants/wideleg.jpg">
+                    <img src="Images/pants/wideleg.jpg" alt="Wide Leg" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="bottoms" data-name="Cargo" data-img="Images/pants/cargo.jpg">
+                    <img src="Images/pants/cargo.jpg" alt="Cargo" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="bottoms" data-name="Baggy" data-img="Images/pants/baggy.jpg">
+                    <img src="Images/pants/baggy.jpg" alt="Baggy" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="bottoms" data-name="Skirt" data-img="Images/pants/skirt.jpg">
+                    <img src="Images/pants/skirt.jpg" alt="Skirt" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="bottoms" data-name="Classic" data-img="Images/pants/classic.jpg">
+                    <img src="Images/pants/classic.jpg" alt="Classic pants" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="bottoms" data-name="Momfit" data-img="Images/pants/momfit.jpg">
+                    <img src="Images/pants/momfit.jpg" alt="Momfit" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="bottoms" data-name="Straight Leg (alt)" data-img="Images/pants/straightleg.jpg">
+                    <img src="Images/pants/straightleg.jpg" alt="Straight leg alt" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="glmy2-row" data-row="shoes">
+                <div class="glmy2-rowhead">
+                  <div class="glmy2-rowtitle"><span>👟</span> Shoes</div>
+                </div>
+                <div class="glmy2-strip" role="list">
+                  <button class="glmy2-item is-selected" type="button" role="listitem" data-category="shoes" data-name="White Sneakers" data-img="Images/shoes/1.jpg">
+                    <img src="Images/shoes/1.jpg" alt="White Sneakers" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="shoes" data-name="Black Sneakers" data-img="Images/shoes/2.jpg">
+                    <img src="Images/shoes/2.jpg" alt="Black Sneakers" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="shoes" data-name="Running Shoes" data-img="Images/shoes/3.jpg">
+                    <img src="Images/shoes/3.jpg" alt="Running Shoes" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="shoes" data-name="Sport Sneakers" data-img="Images/shoes/4.jpg">
+                    <img src="Images/shoes/4.jpg" alt="Sport Sneakers" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="shoes" data-name="Casual Shoes" data-img="Images/shoes/5.jpg">
+                    <img src="Images/shoes/5.jpg" alt="Casual Shoes" />
+                  </button>
+                  <button class="glmy2-item" type="button" role="listitem" data-category="shoes" data-name="Athletic Shoes" data-img="Images/shoes/6.jpg">
+                    <img src="Images/shoes/6.jpg" alt="Athletic Shoes" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="mt-5 flex flex-col sm:flex-row gap-3 justify-center">
+                <button type="button" id="glmy2-add" class="glmy2-btn glmy2-btn-primary"><i class="fa-solid fa-bag-shopping mr-2"></i>Add to cart</button>
+                <a href="itemspage.html" class="glmy2-btn glmy2-btn-ghost text-center"><i class="fa-solid fa-store mr-2"></i>View items</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="bg-glam-light border-t border-glam-pale py-12">
+    <div class="max-w-7xl mx-auto px-4">
+          <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+            <div>
+              <h3 class="text-gray-900 font-medium mb-4">The Glamorize Story</h3>
+              <ul class="space-y-2">
+                <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Journey</a></li>
+                <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Meet The Team</a></li>
+                <li><a href="index.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Our Commitment</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="text-gray-900 font-medium mb-4">Explore</h3>
+              <ul class="space-y-2">
+                <li><a href="glamyai.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamy AI</a></li>
+                <li><a href="categories.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Shop by Category</a></li>
+                <li><a href="localbrands.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Local Brands</a></li>
+                <li><a href="community.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Glamorize Community</a></li>
+                <li><a href="workwithus.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Work with Glamorize</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="text-gray-900 font-medium mb-4">Support</h3>
+              <ul class="space-y-2">
+                <li><a href="contact.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Get In Touch</a></li>
+                <li><a href="faq.html" class="text-gray-600 hover:text-glam-deep text-sm transition">FAQ</a></li>
+                <li><a href="helpcentre.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Help Center</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="text-gray-900 font-medium mb-4">Legal</h3>
+              <ul class="space-y-2">
+                <li><a href="terms.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Terms & Conditions</a></li>
+                <li><a href="privacy.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Privacy Policy</a></li>
+                <li><a href="cookie.html" class="text-gray-600 hover:text-glam-deep text-sm transition">Cookie Policy</a></li>
+              </ul>
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+              <div class="flex items-center mb-4">
+                <img src="logo.png" alt="Glamorize Logo" class="h-10 w-10 mr-2">
+                <span class="text-xl font-light uppercase tracking-widest">Glamorize</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-4">Your style, your glam. Curating the best of Egyptian fashion.</p>
+              <h3 class="text-gray-900 font-medium mb-4">Connect With Us</h3>
+              <div class="flex space-x-4">
+                <a href="#" class="text-gray-500 hover:text-glam-deep transition"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="text-gray-500 hover:text-glam-deep transition"><i class="fab fa-facebook text-xl"></i></a>
+                <a href="#" class="text-gray-500 hover:text-glam-deep transition"><i class="fab fa-pinterest text-xl"></i></a>
+                <a href="#" class="text-gray-500 hover:text-glam-deep transition"><i class="fab fa-tiktok text-xl"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-t border-gray-300 mt-8 pt-8 text-center">
+            <p class="text-gray-500 text-xs">© 2025 Glamorize. All rights reserved.</p>
+          </div>
+        </div>
+  </footer>
+
+  <button class="hanger-cart" aria-label="Cart">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span class="cart-count">0</span>
+  </button>
+
+  <button id="backToTop" onclick="scrollToTop()" class="fixed bottom-24 right-6 z-40 bg-glam-deep text-white p-3 rounded-full shadow-lg transition-all duration-500 ease-in-out translate-y-20 opacity-0 hover:bg-glam-soft hover:shadow-xl">
+        <i class="fa-solid fa-arrow-up text-lg"></i>
+  </button>
+
+  <script src="js/shared.js"></script>
+  <script src="js/glamyai.js"></script>
+</body>
+</html>

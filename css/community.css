@@ -1,0 +1,128 @@
+
+        /* --- General Styles --- */
+        body {
+            background-color: var(--glam-bg);
+            color: #1a1a1a;
+        }
+        
+        /* Underline animation for links */
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        .hover-underline-animation::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #B169C9;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .hover-underline-animation:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+        
+        /* --- Glam Icon Permanent Pulse (Used for header/static icons) --- */
+        @keyframes sparkle-pulse {
+            0% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 4px #D09ADD); }
+            50% { transform: scale(1.1); opacity: 0.8; filter: drop-shadow(0 0 10px #B169C9); }
+            100% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 4px #D09ADD); }
+        }
+
+        .glam-icon-active {
+            animation: sparkle-pulse 2s infinite ease-in-out;
+        }
+        
+        /* --- PAGE-WIDE SPARKLE EFFECT ON HOVER (For main header icon) --- */
+        .sparkle-overlay-effect {
+            transition: all 0.5s ease-in-out;
+            background-color: #fcefff !important; 
+            box-shadow: 0 0 50px rgba(177, 105, 201, 0.8), 0 0 100px rgba(255, 255, 255, 0.5) inset; 
+        }
+
+        /* --- GLAM LIKE EFFECT (The shining, bigger button for posts/videos) --- */
+        @keyframes glam-like-burst {
+            0% { transform: scale(1) rotate(0deg); opacity: 1; filter: drop-shadow(0 0 2px #D09ADD); }
+            50% { transform: scale(1.6) rotate(-5deg); opacity: 0.9; filter: drop-shadow(0 0 20px #B169C9); }
+            100% { transform: scale(1.1) rotate(0deg); opacity: 1; filter: drop-shadow(0 0 5px #D09ADD); }
+        }
+        
+        .glam-like-button {
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            padding: 8px; 
+            border-radius: 50%;
+        }
+
+        .glam-like-button.liked {
+            animation: glam-like-burst 0.5s ease-out 1;
+            transform: scale(1.1);
+        }
+        
+        /* --- Posts & Videos Feed Styling --- */
+        .social-card {
+            background-color: var(--glam-surface);
+            border-radius: 1rem;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            max-width: 600px; /* Constrain the width for a cleaner feed look */
+            margin-left: auto;
+            margin-right: auto;
+        }
+        /* Adjusted Post Content Height for better feed density */
+        .social-card .post-content {
+            /* Responsive: avoid huge fixed blocks on small screens */
+            height: auto;
+            max-height: none;
+        }
+        
+        /* Video Section Specific Look (Vertical/Reel look) */
+        .video-feed-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .video-card-vertical {
+            /* Responsive height for mobile */
+            min-height: clamp(320px, 85vw, 480px); 
+            background-size: cover;
+            background-position: center;
+            border-radius: 1rem;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .video-card-vertical:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 15px rgba(177, 105, 201, 0.3);
+        }
+        .video-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0));
+            padding: 1rem;
+            color: white;
+            min-height: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+        
+        /* New Switch Button Style */
+        .switch-button {
+            @apply px-6 py-3 text-white font-semibold rounded-full shadow-lg transition-all duration-300 transform hover:scale-105;
+            background-color: #D09ADD; /* Glam Soft */
+        }
+        .switch-button i {
+            margin-right: 0.5rem;
+        }
+
+    
